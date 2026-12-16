@@ -1,4 +1,4 @@
-
+﻿
 import { ArrowRight, CheckCircle2 } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
@@ -13,7 +13,7 @@ const HomeIntroduction = () => {
 
                 <div className="intro-image-wrapper">
                     <img
-                        src="/images/hospital-hero.webp"
+                        src="/images/hospital-hero.png"
                         alt={t('home.intro.imageAlt')}
                         className="intro-image"
                         loading="lazy"
@@ -64,3 +64,4 @@ const HomeIntroduction = () => {
 };
 
 export default HomeIntroduction;
+

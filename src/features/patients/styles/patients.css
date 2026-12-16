@@ -1,4 +1,4 @@
-.patients-page {
+﻿.patients-page {
     background: #f3f7fc;
     color: #142f68;
     overflow: hidden;
@@ -11,7 +11,7 @@
     align-items: center;
     background:
         linear-gradient(90deg, rgba(10, 35, 82, 0.92), rgba(10, 35, 82, 0.55)),
-        url('/images/hospital-hero.webp') center 45% / cover no-repeat;
+        url('/images/hospital-hero.png') center 45% / cover no-repeat;
 }
 
 .patients-hero-overlay {
