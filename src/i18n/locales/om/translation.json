@@ -1,0 +1,384 @@
+{
+    "topbar": {
+        "location": "Beddellee, Oromiyaa, Itoophiyaa",
+        "workingHours": "Hawaasa keenya tajaajiluu",
+        "emergency": "Tajaajila Hatattamaa"
+    },
+    "navigation": {
+        "home": "Mana",
+        "about": "Waa'ee Keenya",
+        "services": "Tajaajiloota Keenya",
+        "doctors": "Ogeessota Fayyaa",
+        "patients": "Odeeffannoo Dhukkubsattootaa",
+        "news": "Oduu fi Taateewwan",
+        "contact": "Nu Qunnamaa"
+    },
+    "header": {
+        "tagline": "Kunuunsa Fayyaa Qulqulluu, Tajaajila Gara-laafinaa"
+    },
+    "footer": {
+        "description": "Hawaasa keenyaaf kunuunsa fayyaa qulqulluu fi tajaajila gara-laafinaa kennuuf kutannoo qabna.",
+        "quickLinks": "Geessitoota Ariifachiisoo",
+        "contactUs": "Nu Qunnamaa",
+        "followUs": "Nu Hordofaa",
+        "location": "Beddellee, Oromiyaa, Itoophiyaa",
+        "copyright": "Hospitaala Tokkummaa Beddellee. Mirgi hundi eegamaadha."
+    }
+
+    ,
+    "home": {
+        "hero": {
+            "eyebrow": "BAGA NAGAAN HOSPITAALA BEDELLEE UNITED",
+            "title": "Fayyaan Keessan Dursa Keenya",
+            "description": "Hawaasa keenyaaf kunuunsa fayyaa gara-laafinaa fi tajaajila yaalaa qulqullina qabu kennuuf kutannoo qabna. Fayyaan keessan dursa keenya.",
+            "primaryButton": "Tajaajiloota Keenya Ilaalaa",
+            "secondaryButton": "Nu Qunnamaa",
+            "imageAlt": "Ogeessota fayyaa hospitaala ammayyaa keessatti tajaajila kennan"
+        },
+        "intro": {
+            "eyebrow": "WAA'EE HOSPITAALA KEENYAA",
+            "title": "Kunuunsa Fayyaa Jaalalaa fi Kutannoodhaan",
+            "description": "Baga gara Hospitaala Bedellee United dhuftan. Hawaasni keenya odeeffannoo barbaachisaa hospitaalaa, tajaajiloota fayyaa fi qabeenya dhukkubsattootaa akka argatu gargaaruuf as jirra.",
+            "descriptionTwo": "Tajaajiloota argaman, kutaa hospitaalaa fi odeeffannoo daawwannaa keessaniif barbaachisu baruuf marsariitii keenya daawwadhaa.",
+            "button": "Dabalataan Baradhaa",
+            "imageAlt": "Ogeessota fayyaa hospitaala ammayyaa keessatti"
+        },
+        "quickAccess": {
+            "eyebrow": "AKKAMITTI ISIN GARGAARUU DANDEENYA?",
+            "title": "Odeeffannoo Barbaaddan Argadhaa",
+            "description": "Odeeffannoo fi qabeenya hospitaalaa barbaachisaa ta'e saffisaan argadhaa.",
+            "services": {
+                "title": "Tajaajiloota Yaalaa",
+                "description": "Tajaajiloota fayyaa jiran ilaalaa."
+            },
+            "departments": {
+                "title": "Kutaalee Keenya",
+                "description": "Waa'ee kutaalee hospitaalaa odeeffannoo argadhaa."
+            },
+            "patients": {
+                "title": "Odeeffannoo Dhukkubsattootaa",
+                "description": "Odeeffannoo daawwannaa keessaniif isin gargaaru."
+            },
+            "contact": {
+                "title": "Nu Qunnamaa",
+                "description": "Odeeffannoo quunnamtii fi bakka hospitaalaa argadhaa."
+            },
+            "link": "Ilaalaa"
+        },
+"medicalServices": {
+    "eyebrow": "TJAJILA FAYYAA KEENYA",
+    "title": "Tajaajiloota Fayyaa",
+    "description": "Waa'ee tajaajiloota fayyaa Hospitaala Waliigalaa Bedelle keessatti argamuu danda'anii odeeffannoo ilaalaa.",
+    "learnMore": "Dabalata Baradhu",
+    "viewAll": "Tajaajiloota Hunda Ilaali",
+    "items": {
+        "outpatient": {
+            "title": "Tajaajila Dhukkubsattoota Alaa",
+            "description": "Odeeffannoo waa'ee qorannoo fi kunuunsa dhukkubsattoota hospitaala keessa hin bulle."
+        },
+        "inpatient": {
+            "title": "Tajaajila Dhukkubsattoota Keessaa",
+            "description": "Odeeffannoo waa'ee simannaa fi kunuunsa dhukkubsattoota hospitaala keessa bulanii."
+        },
+        "emergency": {
+            "title": "Tajaajila Hatattamaa",
+            "description": "Odeeffannoo waa'ee kunuunsa fayyaa hatattamaa."
+        },
+        "diagnostics": {
+            "title": "Tajaajila Qorannoo",
+            "description": "Odeeffannoo waa'ee qorannoowwan fayyaa fi tajaajiloota adda baasuu dhukkubaa."
+        },
+        "maternal": {
+            "title": "Fayyaa Haadholii fi Daa'immanii",
+            "description": "Odeeffannoo waa'ee kunuunsa fayyaa haadholii, daa'immanii fi maatii."
+        },
+        "pharmacy": {
+            "title": "Tajaajila Mana Qorichaa",
+            "description": "Odeeffannoo waa'ee tajaajila mana qorichaa fi qorichoota."
+        }
+    }
+},
+"departments": {
+    "eyebrow": "KUTAALEE YAALAA KEENYA",
+    "title": "Kutaaalee Hospitaalaa Keenya",
+    "description": "Kutaaalee adda addaa qoradhaa, odeeffannoo daawwannaa hospitaalaa keessaniif barbaachisu argadhaa.",
+    "learnMore": "Dabalataan Baradhu",
+    "viewAll": "Kutaaalee Hunda Ilaali",
+    "items": {
+        "generalMedicine": {
+            "title": "Yaala Waliigalaa",
+            "description": "Odeeffannoo waa'ee marii fi kunuunsa yaalaa waliigalaa."
+        },
+        "surgery": {
+            "title": "Yaala Baqaqsanii Hodhuu",
+            "description": "Odeeffannoo waa'ee tajaajila baqaqsanii hodhuu fi kunuunsa dhukkubsattootaa."
+        },
+        "pediatrics": {
+            "title": "Yaala Daa'immanii",
+            "description": "Odeeffannoo waa'ee kunuunsa fayyaa daa'immanii."
+        },
+        "obstetrics": {
+            "title": "Fayyaa Dubartootaa fi Da'umsaa",
+            "description": "Odeeffannoo waa'ee fayyaa dubartootaa fi kunuunsa haadholii."
+        },
+        "laboratory": {
+            "title": "Laaboraatoorii",
+            "description": "Odeeffannoo waa'ee qorannoo laaboraatoorii."
+        },
+        "radiology": {
+            "title": "Raadiyooloojii",
+            "description": "Odeeffannoo waa'ee tajaajila suuraa yaalaa."
+        }
+    }
+},
+"whyChoose": {
+    "eyebrow": "KUTAALEE FI KAAYYOO KEENYA",
+    "title": "Odeeffannoo Fayyaa Hawaasaaf",
+    "description": "Duudhaa fi kaayyoo odeeffannoo fi qabeenya marsariitii hospitaala keenyaa qajeelchan qoradhaa.",
+    "items": {
+        "community": {
+            "title": "Hawaasaaf Xiyyeeffannoo",
+            "description": "Marsariitiin keenya hawaasni naannoo odeeffannoo barbaachisaa hospitaalaa salphaatti akka argatu gargaaruuf kan qophaa'edha."
+        },
+        "healthcare": {
+            "title": "Odeeffannoo Fayyaa",
+            "description": "Odeeffannoo tajaajiloota hospitaalaa fi kutaaalee bakka tokkotti argadhaa."
+        },
+        "information": {
+            "title": "Qabeenya Faayidaa Qabu",
+            "description": "Odeeffannoo daawwannaa hospitaala keessaniif isin gargaaru argadhaa."
+        },
+        "accessibility": {
+            "title": "Afaanota Hedduun",
+            "description": "Odeeffannoo marsariitichaa Afaan Ingiliffaa, Afaan Oromoo fi Afaan Amaaraatiin argadhaa."
+        }
+    }
+},
+"statistics": {
+    "eyebrow": "HOSPITAALA KEENYA LAKKOOFSOTAAN",
+    "title": "Dhiibbaa Keenya Gabaabumatti",
+    "description": "Odeeffannoo fi lakkoofsota mirkanaa'an irratti hundaa'uun waa'ee hospitaala keenyaa baradhaa.",
+    "pending": "Mirkanaa'uu qaba",
+    "note": "Lakkoofsotni ofiisaa hospitaalaa erga mirkanaa'anii fi hayyamamanii booda asitti ni maxxanfamu.",
+    "items": {
+        "patients": {
+            "title": "Dhukkubsattoota Tajaajilaman"
+        },
+        "professionals": {
+            "title": "Ogeessota Fayyaa"
+        },
+        "departments": {
+            "title": "Kutaaalee Hospitaalaa"
+        },
+        "experience": {
+            "title": "Waggaa Tajaajilaa"
+        }
+    }
+},
+"news": {
+    "eyebrow": "ODUU FI BEKSISA",
+    "title": "Oduu Haaraa Hospitaala Keenya",
+    "description": "Beeksisa hospitaalaa, odeeffannoo fayyaa fi haaromsa haaraa hordofaa.",
+    "viewAll": "Oduu Hunda Ilaali",
+    "readMore": "Dabalataan Dubbisi",
+    "draftLabel": "Qabiyyee fakkeenyaa",
+    "categories": {
+        "announcement": "Beeksisa",
+        "healthInformation": "Odeeffannoo Fayyaa",
+        "hospitalUpdate": "Haaromsa Hospitaalaa"
+    },
+    "articles": {
+        "hospital-announcement": {
+            "title": "Beeksisa Hospitaalaa",
+            "excerpt": "Beeksisa barbaachisaa fi odeeffannoo ofiisaa Hospitaala Waliigalaa Bedellee irraa argadhaa.",
+            "imageAlt": "Gamoo hospitaalaa fi naannoo isaa",
+
+            "hospital-announcement": {
+                "title": "Beeksisa Hospitaalaa",
+                "excerpt": "Beeksisa barbaachisaa fi odeeffannoo ofiisaa Hospitaala Waliigalaa Bedellee irraa argadhaa.",
+                "imageAlt": "Gamoo hospitaalaa fi naannoo isaa",
+                "body": "Fuulli fakkeenyaa kun akkaataa beeksisoonni ofiisaa hospitaalaa itti dhiyaatan agarsiisa. Beeksisoonni barbaachisoo, haaromsi tajaajilaa fi odeeffannoon ofiisaa biroo erga hospitaalaan mirkanaa'anii booda asitti maxxanfamuu danda'u."
+            },
+            "community-health-information": {
+                "title": "Odeeffannoo Fayyaa Hawaasaa",
+                "excerpt": "Odeeffannoo fayyaa waliigalaa fi barnoota fayyaa hawaasaaf qophaa'e qoradhaa.",
+                "imageAlt": "Naannoo tajaajila fayyaa hospitaalaa",
+                "body": "Fuulli fakkeenyaa kun akkaataa hospitaalichi barnoota fayyaa waliigalaa fi odeeffannoo hawaasaa itti qooduu danda'u agarsiisa. Odeeffannoon fayyaa asitti maxxanfamu ogeessota fayyaa gahumsa qaban biratti ilaalamuu fi mirkanaa'uu qaba."
+            },
+            "patient-visit-guidance": {
+                "title": "Daawwannaa Hospitaalaaf Qophaa'uu",
+                "excerpt": "Odeeffannoo dhukkubsattoonni daawwannaa hospitaalaaf qophaa'uuf barbaadan baradhaa.",
+                "imageAlt": "Naannoo hospitaalaa",
+                "body": "Fuulli fakkeenyaa kun dhukkubsattoonni fi daawwattoonni hospitaala dhufuu isaanii dura odeeffannoo barbaachisaa itti argatan agarsiisa. Qophiin daawwannaa, qajeelfamni dhukkubsattootaa fi odeeffannoon quunnamtii hospitaalaan mirkanaa'uu qaba."
+            }
+        },
+        "community-health-information": {
+            "title": "Odeeffannoo Fayyaa Hawaasaa",
+            "excerpt": "Odeeffannoo fayyaa waliigalaa fi barnoota fayyaa hawaasaaf qophaa'e qoradhaa.",
+            "imageAlt": "Naannoo tajaajila fayyaa hospitaalaa",
+
+            "hospital-announcement": {
+                "title": "Beeksisa Hospitaalaa",
+                "excerpt": "Beeksisa barbaachisaa fi odeeffannoo ofiisaa Hospitaala Waliigalaa Bedellee irraa argadhaa.",
+                "imageAlt": "Gamoo hospitaalaa fi naannoo isaa",
+                "body": "Fuulli fakkeenyaa kun akkaataa beeksisoonni ofiisaa hospitaalaa itti dhiyaatan agarsiisa. Beeksisoonni barbaachisoo, haaromsi tajaajilaa fi odeeffannoon ofiisaa biroo erga hospitaalaan mirkanaa'anii booda asitti maxxanfamuu danda'u."
+            },
+            "community-health-information": {
+                "title": "Odeeffannoo Fayyaa Hawaasaa",
+                "excerpt": "Odeeffannoo fayyaa waliigalaa fi barnoota fayyaa hawaasaaf qophaa'e qoradhaa.",
+                "imageAlt": "Naannoo tajaajila fayyaa hospitaalaa",
+                "body": "Fuulli fakkeenyaa kun akkaataa hospitaalichi barnoota fayyaa waliigalaa fi odeeffannoo hawaasaa itti qooduu danda'u agarsiisa. Odeeffannoon fayyaa asitti maxxanfamu ogeessota fayyaa gahumsa qaban biratti ilaalamuu fi mirkanaa'uu qaba."
+            },
+            "patient-visit-guidance": {
+                "title": "Daawwannaa Hospitaalaaf Qophaa'uu",
+                "excerpt": "Odeeffannoo dhukkubsattoonni daawwannaa hospitaalaaf qophaa'uuf barbaadan baradhaa.",
+                "imageAlt": "Naannoo hospitaalaa",
+                "body": "Fuulli fakkeenyaa kun dhukkubsattoonni fi daawwattoonni hospitaala dhufuu isaanii dura odeeffannoo barbaachisaa itti argatan agarsiisa. Qophiin daawwannaa, qajeelfamni dhukkubsattootaa fi odeeffannoon quunnamtii hospitaalaan mirkanaa'uu qaba."
+            }
+        },
+        "patient-visit-guidance": {
+            "title": "Daawwannaa Hospitaalaaf Qophaa'uu",
+            "excerpt": "Odeeffannoo dhukkubsattoonni daawwannaa hospitaalaaf qophaa'uuf barbaadan baradhaa.",
+            "imageAlt": "Naannoo hospitaalaa",
+
+            "hospital-announcement": {
+                "title": "Beeksisa Hospitaalaa",
+                "excerpt": "Beeksisa barbaachisaa fi odeeffannoo ofiisaa Hospitaala Waliigalaa Bedellee irraa argadhaa.",
+                "imageAlt": "Gamoo hospitaalaa fi naannoo isaa",
+                "body": "Fuulli fakkeenyaa kun akkaataa beeksisoonni ofiisaa hospitaalaa itti dhiyaatan agarsiisa. Beeksisoonni barbaachisoo, haaromsi tajaajilaa fi odeeffannoon ofiisaa biroo erga hospitaalaan mirkanaa'anii booda asitti maxxanfamuu danda'u."
+            },
+            "community-health-information": {
+                "title": "Odeeffannoo Fayyaa Hawaasaa",
+                "excerpt": "Odeeffannoo fayyaa waliigalaa fi barnoota fayyaa hawaasaaf qophaa'e qoradhaa.",
+                "imageAlt": "Naannoo tajaajila fayyaa hospitaalaa",
+                "body": "Fuulli fakkeenyaa kun akkaataa hospitaalichi barnoota fayyaa waliigalaa fi odeeffannoo hawaasaa itti qooduu danda'u agarsiisa. Odeeffannoon fayyaa asitti maxxanfamu ogeessota fayyaa gahumsa qaban biratti ilaalamuu fi mirkanaa'uu qaba."
+            },
+            "patient-visit-guidance": {
+                "title": "Daawwannaa Hospitaalaaf Qophaa'uu",
+                "excerpt": "Odeeffannoo dhukkubsattoonni daawwannaa hospitaalaaf qophaa'uuf barbaadan baradhaa.",
+                "imageAlt": "Naannoo hospitaalaa",
+                "body": "Fuulli fakkeenyaa kun dhukkubsattoonni fi daawwattoonni hospitaala dhufuu isaanii dura odeeffannoo barbaachisaa itti argatan agarsiisa. Qophiin daawwannaa, qajeelfamni dhukkubsattootaa fi odeeffannoon quunnamtii hospitaalaan mirkanaa'uu qaba."
+            }
+        }
+    },
+
+    "backHome": "Gara Fuula Jalqabaatti Deebi'i",
+    "browseLabel": "HAAROMSA KEENYA QORADHAA",
+    "allArticles": "Oduu fi Haaromsa Hunda",
+    "articlesCount": "odeeffannoowwan",
+    "filterLabel": "Oduu akaakuu isaatiin filadhu",
+    "allCategories": "Hunda",
+    "noArticles": "Odeeffannoon akaakuu kana keessatti hin argamne.",
+    "backToNews": "Gara Oduutti Deebi'i",
+    "notFoundTitle": "Odeeffannoon Hin Argamne",
+    "notFound": "Odeeffannoon barbaaddan haqamuu ykn hin jiraachuu danda'a.",
+    "previewTitle": "Beeksisa Qabiyyee Fakkeenyaa",
+    "previewNote": "Kun qabiyyee fakkeenyaa dizaayinii marsariitichaa agarsiisuuf qophaa'edha. Beeksisa ofiisaa hospitaalaa miti. Qabiyyeen ofiisaa maxxanfamuu dura hospitaalaan ilaalamuu fi mirkanaa'uu qaba.",
+    "articleContentHeading": "Waa'ee Odeeffannoo Kana"
+
+}
+    },
+"backToDepartments": "Gara Kutaaaleetti Deebi'i",
+"notFound": "Kutaan Hin Argamne",
+"detailLabel": "IBSA WALIIGALAA KUTAA",
+"detailHeading": "Waa'ee Kutaa Kanaa",
+"detailDescription": "Fuulli kun odeeffannoo waa'ee kutaa hospitaalaa kanaa kenna. Odeeffannoon dabalataa waa'ee tajaajiloota, meeshaalee fi hojjettoota isaa erga hospitaalaan mirkanaa'ee booda asitti dabalamu danda'a.",
+"confirmationNote": "Odeeffannoon kutaa kanaa qophaa'aa jira; maxxanfamuu dura hospitaalaan mirkanaa'uu qaba.",
+"contactHospital": "Hospitaala Quunnamaa",
+
+"patients": {
+    "hero": {
+        "eyebrow": "ODEEFFANNOO DHUKKUBSATAA",
+        "title": "Adeemsi Kunuunsa Fayyaa Keessanii Asirraa Eegala",
+        "description": "Odeeffannoo gara hospitaalaa dhufuu keessan qopheessuuf isin gargaaru argadhaa.",
+        "button": "Odeeffannoo Dhukkubsataa Ilaalaa"
+    },
+    "intro": {
+        "eyebrow": "ISIN GARGAARUUF AS JIRRA",
+        "title": "Odeeffannoo Dhukkubsattootaa fi Maatii Isaaniif",
+        "description": "Odeeffannoon ifa ta'e dhukkubsattootaa fi maatii isaanii qophii gaarii akka qabaatan gargaara. Odeeffannoo waliigalaa kana dubbisaa; adeemsa yeroo ammaa mirkaneessuuf hospitaala qunnamaa."
+    },
+    "resources": {
+        "eyebrow": "ODEEFFANNOO DHUKKUBSATAA",
+        "title": "Maalin Isin Gargaaruu Dandeenya?",
+        "description": "Odeeffannoo barbaaddan argachuuf mata duree filadhaa.",
+        "items": {
+            "visits": {
+                "title": "Daawwannaa fi Galmee Hospitaalaa",
+                "description": "Hospitaala dhufuuf qophaa'uuf gorsa waliigalaa."
+            },
+            "admission": {
+                "title": "Hospitaala Seenuu fi Bahuu",
+                "description": "Adeemsa waliigalaa hospitaala seenuu fi bahuu baradhaa."
+            },
+            "rights": {
+                "title": "Mirgaa fi Itti Gaafatamummaa Dhukkubsataa",
+                "description": "Kunuunsa kabajaa fi itti gaafatamummaa qabu hubadhaa."
+            },
+            "faqs": {
+                "title": "Gaaffilee Yeroo Baay'ee Gaafataman",
+                "description": "Gaaffilee dhukkubsattootaa fi daawwattootaa irratti deebii argadhaa."
+            }
+        }
+    },
+    "visits": {
+        "eyebrow": "DAAWWANNAAN DURA",
+        "title": "Daawwannaa fi Galmee Hospitaalaa",
+        "description": "Dursanii qophaa'uun daawwannaa hospitaalaa keessan salphisuuf gargaara. Yaada waliigalaa armaan gadii ilaalaa:",
+        "points": [
+            "Yoo jiraate eenyummaa keessan mirkaneessuuf ragaa eenyummaa fidaa.",
+            "Galmee yaalaa ykn bu'aa qorannoo duraanii yoo qabaattan fidaa.",
+            "Maqaa qoricha yeroo ammaa fudhattan tarreessaa qopheeffadhaa.",
+            "Mallattoolee dhukkubaa fi yaaddoo keessan ogeessota fayyaatti ifatti ibsaa.",
+            "Bakka deemuu qabdan yoo hin beekne hojjettoota hospitaalaa gaafadhaa."
+        ]
+    },
+    "admission": {
+        "eyebrow": "ADEEMSA KUNUUNSA KEESSANII",
+        "title": "Hospitaala Seenuu fi Bahuu",
+        "description": "Dhukkubsattoonni tokko tokko hordoffii, yaala ykn kunuunsa dabalataaf hospitaala turuun isaan barbaachisuu danda'a. Gareen ogeessota fayyaa kunuunsa yaadame ni ibsa, gaaffii keessan ni deebisa, adeemsa kana keessattis isin ni qajeelcha.",
+        "note": "Ulaagaaleen hospitaala seenuu, qophiin bahuu, sa'aatiin daawwannaa fi adeemsi biroo kallattiidhaan hospitaala irraa mirkanaa'uu qabu."
+    },
+    "rights": {
+        "eyebrow": "KUNUUNSA KABAJAA QABU",
+        "title": "Mirgaa fi Itti Gaafatamummaa Dhukkubsataa",
+        "description": "Dhukkubsataan hundi kabajaa fi ulfinaan ilaalamuu qaba. Yaad-rimeewwan waliigalaa armaan gadii imaammata dhukkubsataa hospitaalichaa waliin ilaalamuu qabu.",
+        "items": [
+            "Kabajaa fi ulfinaan ilaalamuu.",
+            "Waa'ee kunuunsa isaanii odeeffannoo hubatamuu danda'u argachuu.",
+            "Odeeffannoon dhuunfaa isaanii iccitii fi kabajaan qabamuu.",
+            "Gaaffii gaafachuu fi murtoo kunuunsaa keessatti hirmaachuu.",
+            "Waa'ee fayyaa isaanii odeeffannoo sirrii kennuu.",
+            "Hojjettoota fayyaa fi dhukkubsattoota biroo kabajuu."
+        ]
+    },
+    "faq": {
+        "eyebrow": "GARGAARSA DABALATAA BARBAADDUU?",
+        "title": "Gaaffilee Yeroo Baay'ee Gaafataman",
+        "description": "Gaaffilee waliigalaa dhukkubsattootaa fi daawwattoonni gaafachuu danda'aniif deebii armaan gadii ilaalaa.",
+        "questions": {
+            "whatToBring": {
+                "question": "Yeroo hospitaala dhufu maal fiduu qaba?",
+                "answer": "Yoo jiraate ragaa eenyummaa, galmee yaalaa duraanii ykn bu'aa qorannoo, akkasumas tarree qorichoota yeroo ammaa fudhattan fidaa. Ulaagaalee addaa hospitaalicharraa mirkaneeffadhaa."
+            },
+            "findDepartment": {
+                "question": "Kutaa yaalaa sirrii akkamitti argachuu danda'a?",
+                "answer": "Kutaa Departments marsariitii kanaa ilaalu dandeessu. Hospitaala yeroo geessan simannaa ykn hojjettoota hospitaalaa kallattii gaafadhaa."
+            },
+            "visitingHours": {
+                "question": "Sa'aatii daawwannaa hospitaalaa eessaa argachuu danda'a?",
+                "answer": "Sa'aatii daawwannaa fi ulaagaalee daawwattootaa yeroo ammaa mirkaneeffachuuf kallattiidhaan hospitaala qunnamaa."
+            },
+            "emergency": {
+                "question": "Yeroo hatattamaa fayyaa maal gochuu qaba?",
+                "answer": "Dafee gargaarsa yaalaa argachuuf gara dhaabbata yaalaa hatattamaa dhihoo jiru deema. Yeroo kunuunsi hatattamaa barbaachisu marsariitii kana ilaaluun gargaarsa barbaachisaa hin tursiisin."
+            },
+            "languages": {
+                "question": "Marsariitii kana afaanota adda addaatiin ilaaluu nan danda'aa?",
+                "answer": "Eeyyee. Marsariitichi Afaan Ingilizii, Afaan Oromoo fi Afaan Amaaraa ni deeggara."
+            }
+        }
+    },
+    "previewNote": "Hubachiisa: Fuulli kun yeroo ammaa kaayyoo agarsiisa marsariitiif odeeffannoo waliigalaa qofa dhiyeessa. Imaammata ofiisaa hospitaalichaa miti. Adeemsi, ulaagaaleen fi imaammatni dhukkubsattootaa hundi maxxanfamuu isaanii dura Hospitaala Gamtaa Beddelleetiin ilaalamuu fi raggaasifamuu qabu."
+}
+}

@@ -1,0 +1,390 @@
+{
+    "topbar": {
+        "location": "Bedelle, Oromia, Ethiopia",
+        "workingHours": "Serving our community",
+        "emergency": "Emergency Services"
+    },
+    "navigation": {
+        "home": "Home",
+        "about": "About Us",
+        "services": "Our Services",
+        "doctors": "Our Doctors",
+        "patients": "Patient Information",
+        "news": "News & Events",
+        "contact": "Contact Us"
+    },
+    "header": {
+        "tagline": "Quality Healthcare, Compassionate Service"
+    },
+    "footer": {
+        "description": "Committed to providing quality healthcare and compassionate services to our community.",
+        "quickLinks": "Quick Links",
+        "contactUs": "Contact Us",
+        "followUs": "Follow Us",
+        "location": "Bedelle, Oromia, Ethiopia",
+        "copyright": "Bedelle United Hospital. All rights reserved."
+    }
+
+    ,
+    "home": {
+        "hero": {
+            "eyebrow": "WELCOME TO BEDELLE UNITED HOSPITAL",
+            "title": "Your Health, Our Priority",
+            "description": "We are committed to providing compassionate healthcare and quality medical services to our community. Your wellbeing is at the heart of everything we do.",
+            "primaryButton": "Explore Our Services",
+            "secondaryButton": "Contact Us",
+            "imageAlt": "Healthcare professionals providing care in a modern hospital"
+        },
+
+        "intro": {
+            "eyebrow": "ABOUT OUR HOSPITAL",
+            "title": "Healthcare With Compassion and Commitment",
+            "description": "Welcome to Bedelle United Hospital. We are here to help our community access important hospital information, healthcare services, and patient resources.",
+            "descriptionTwo": "Explore our website to learn about available services, discover hospital departments, and find useful information for your visit.",
+            "button": "Discover More",
+            "imageAlt": "Healthcare professionals in a modern hospital"
+        },
+        "quickAccess": {
+            "eyebrow": "HOW CAN WE HELP YOU?",
+            "title": "Find What You Need",
+            "description": "Quickly access important hospital information and resources.",
+            "services": {
+                "title": "Medical Services",
+                "description": "Explore available healthcare services."
+            },
+            "departments": {
+                "title": "Our Departments",
+                "description": "Find information about hospital departments."
+            },
+            "patients": {
+                "title": "Patient Information",
+                "description": "Useful information to help prepare for your visit."
+            },
+            "contact": {
+                "title": "Contact Us",
+                "description": "Find hospital contact and location information."
+            },
+            "link": "Explore"
+        },
+"medicalServices": {
+    "eyebrow": "OUR HEALTHCARE",
+    "title": "Healthcare Services",
+    "description": "Explore information about healthcare services that may be available at Bedelle United Hospital.",
+    "learnMore": "Learn More",
+    "viewAll": "Explore All Services",
+    "items": {
+        "outpatient": {
+            "title": "Outpatient Care",
+            "description": "Information about consultations and care for patients who do not require hospital admission."
+        },
+        "inpatient": {
+            "title": "Inpatient Care",
+            "description": "Information about hospital admission and care for patients who need to stay in the hospital."
+        },
+        "emergency": {
+            "title": "Emergency Care",
+            "description": "Information about urgent medical attention and emergency care arrangements."
+        },
+        "diagnostics": {
+            "title": "Diagnostic Services",
+            "description": "Information about medical examinations and diagnostic services."
+        },
+        "maternal": {
+            "title": "Maternal and Child Health",
+            "description": "Information about healthcare for mothers, children, and families."
+        },
+        "pharmacy": {
+            "title": "Pharmacy Services",
+            "description": "Information about pharmacy facilities and medicine-related services."
+        }
+    }
+},
+
+"departments": {
+    "eyebrow": "OUR HOSPITAL DEPARTMENTS",
+    "title": "Explore Our Departments",
+    "description": "Discover the different departments and find the information you need for your hospital visit.",
+    "learnMore": "Learn More",
+    "viewAll": "View All Departments",
+    "items": {
+        "generalMedicine": {
+            "title": "General Medicine",
+            "description": "Information about general medical consultations and care."
+        },
+        "surgery": {
+            "title": "Surgery",
+            "description": "Information about surgical services and patient care."
+        },
+        "pediatrics": {
+            "title": "Pediatrics",
+            "description": "Information about healthcare for infants and children."
+        },
+        "obstetrics": {
+            "title": "Obstetrics and Gynecology",
+            "description": "Information about women's health and maternity care."
+        },
+        "laboratory": {
+            "title": "Laboratory",
+            "description": "Information about laboratory and diagnostic testing."
+        },
+        "radiology": {
+            "title": "Radiology",
+            "description": "Information about medical imaging services."
+        }
+    }
+},
+"whyChoose": {
+    "eyebrow": "OUR COMMITMENT",
+    "title": "Healthcare Information With the Community in Mind",
+    "description": "Discover the values and priorities that guide the information and resources presented on our hospital website.",
+    "items": {
+        "community": {
+            "title": "Community Focus",
+            "description": "Our website aims to make important hospital information easier for the local community to find."
+        },
+        "healthcare": {
+            "title": "Healthcare Information",
+            "description": "Explore information about hospital services and departments in one convenient place."
+        },
+        "information": {
+            "title": "Helpful Resources",
+            "description": "Find useful information to help you prepare for your hospital visit."
+        },
+        "accessibility": {
+            "title": "Multilingual Access",
+            "description": "Access website information in English, Afaan Oromo, and Amharic."
+        }
+    }
+},
+"statistics": {
+    "eyebrow": "OUR HOSPITAL IN NUMBERS",
+    "title": "Our Impact at a Glance",
+    "description": "Learn more about our hospital through verified information and figures.",
+    "pending": "To be confirmed",
+    "note": "Official hospital statistics will be published here after verification and approval.",
+    "items": {
+        "patients": {
+            "title": "Patients Served"
+        },
+        "professionals": {
+            "title": "Healthcare Professionals"
+        },
+        "departments": {
+            "title": "Hospital Departments"
+        },
+        "experience": {
+            "title": "Years of Service"
+        }
+    }
+},
+"news": {
+    "eyebrow": "NEWS & ANNOUNCEMENTS",
+    "title": "Latest News From Our Hospital",
+    "description": "Stay informed with hospital announcements, health information, and updates.",
+    "viewAll": "View All News",
+    "readMore": "Read More",
+    "draftLabel": "Sample content",
+    "categories": {
+        "announcement": "Announcement",
+        "healthInformation": "Health Information",
+        "hospitalUpdate": "Hospital Update"
+    },
+    "articles": {
+        
+        "hospital-announcement": {
+            "title": "Hospital Announcements",
+            "excerpt": "Find important announcements and official notices from Bedelle United Hospital.",
+            "imageAlt": "Hospital building and surroundings",
+
+            "hospital-announcement": {
+                "title": "Hospital Announcements",
+                "excerpt": "Find important announcements and official notices from Bedelle United Hospital.",
+                "imageAlt": "Hospital building and surroundings",
+                "body": "This sample page demonstrates how official hospital announcements will be presented. Important notices, service updates, and other official information can be published here after approval by the hospital."
+            },
+            "community-health-information": {
+                "title": "Community Health Information",
+                "excerpt": "Explore general health information and educational resources for the community.",
+                "imageAlt": "Hospital healthcare environment",
+                "body": "This sample page demonstrates how the hospital can share general health education and community information. All medical information published here should be reviewed and approved by qualified hospital professionals."
+            },
+            "patient-visit-guidance": {
+                "title": "Preparing for Your Hospital Visit",
+                "excerpt": "Learn about the information patients may need when preparing for a hospital visit.",
+                "imageAlt": "Hospital environment",
+                "body": "This sample page demonstrates how patients and visitors can access helpful information before visiting the hospital. Official visiting arrangements, patient instructions, and contact information should be confirmed by the hospital before publication."
+            }
+        },
+        "community-health-information": {
+            "title": "Community Health Information",
+            "excerpt": "Explore general health information and educational resources for the community.",
+            "imageAlt": "Hospital healthcare environment",
+
+            "hospital-announcement": {
+                "title": "Hospital Announcements",
+                "excerpt": "Find important announcements and official notices from Bedelle United Hospital.",
+                "imageAlt": "Hospital building and surroundings",
+                "body": "This sample page demonstrates how official hospital announcements will be presented. Important notices, service updates, and other official information can be published here after approval by the hospital."
+            },
+            "community-health-information": {
+                "title": "Community Health Information",
+                "excerpt": "Explore general health information and educational resources for the community.",
+                "imageAlt": "Hospital healthcare environment",
+                "body": "This sample page demonstrates how the hospital can share general health education and community information. All medical information published here should be reviewed and approved by qualified hospital professionals."
+            },
+            "patient-visit-guidance": {
+                "title": "Preparing for Your Hospital Visit",
+                "excerpt": "Learn about the information patients may need when preparing for a hospital visit.",
+                "imageAlt": "Hospital environment",
+                "body": "This sample page demonstrates how patients and visitors can access helpful information before visiting the hospital. Official visiting arrangements, patient instructions, and contact information should be confirmed by the hospital before publication."
+            }
+        },
+        "patient-visit-guidance": {
+            "title": "Preparing for Your Hospital Visit",
+            "excerpt": "Learn about the information patients may need when preparing for a hospital visit.",
+            "imageAlt": "Hospital environment",
+            "hospital-announcement": {
+                "title": "Hospital Announcements",
+                "excerpt": "Find important announcements and official notices from Bedelle United Hospital.",
+                "imageAlt": "Hospital building and surroundings",
+                "body": "This sample page demonstrates how official hospital announcements will be presented. Important notices, service updates, and other official information can be published here after approval by the hospital."
+            },
+            "community-health-information": {
+                "title": "Community Health Information",
+                "excerpt": "Explore general health information and educational resources for the community.",
+                "imageAlt": "Hospital healthcare environment",
+                "body": "This sample page demonstrates how the hospital can share general health education and community information. All medical information published here should be reviewed and approved by qualified hospital professionals."
+            },
+            "patient-visit-guidance": {
+                "title": "Preparing for Your Hospital Visit",
+                "excerpt": "Learn about the information patients may need when preparing for a hospital visit.",
+                "imageAlt": "Hospital environment",
+                "body": "This sample page demonstrates how patients and visitors can access helpful information before visiting the hospital. Official visiting arrangements, patient instructions, and contact information should be confirmed by the hospital before publication."
+            }
+        }
+    },
+    
+        "backHome": "Back to Home",
+        "browseLabel": "EXPLORE OUR UPDATES",
+        "allArticles": "All News & Updates",
+        "articlesCount": "articles",
+        "filterLabel": "Filter news by category",
+        "allCategories": "All",
+        "noArticles": "No articles found in this category.",
+        "backToNews": "Back to News",
+        "notFoundTitle": "Article Not Found",
+        "notFound": "The news article you are looking for may have been removed or does not exist.",
+        "previewTitle": "Sample Content Notice",
+        "previewNote": "This is sample website content for layout preview. It is not an official hospital announcement. Official content must be reviewed and approved by the hospital before publication.",
+        "articleContentHeading": "About This Information"
+    
+    
+}
+    },
+
+"backToDepartments": "Back to Departments",
+"notFound": "Department Not Found",
+"detailLabel": "DEPARTMENT OVERVIEW",
+"detailHeading": "About This Department",
+"detailDescription": "This page provides information about this hospital department. More details about its services, facilities, and team can be added here once verified by the hospital.",
+"confirmationNote": "Department information is being prepared and should be confirmed with the hospital before publication.",
+"contactHospital": "Contact the Hospital"
+,
+"patients": {
+    "hero": {
+        "eyebrow": "PATIENT INFORMATION",
+        "title": "Your Care Journey Starts Here",
+        "description": "Find helpful information to prepare for your visit and understand your journey through our hospital.",
+        "button": "Explore Patient Resources"
+    },
+    "intro": {
+        "eyebrow": "HERE TO HELP",
+        "title": "Information for Patients and Families",
+        "description": "We believe that clear information helps patients and families feel more prepared. Explore these general resources and contact the hospital to confirm current procedures."
+    },
+    "resources": {
+        "eyebrow": "PATIENT RESOURCES",
+        "title": "How Can We Help You?",
+        "description": "Choose a topic to find helpful information.",
+        "items": {
+            "visits": {
+                "title": "Hospital Visits & Registration",
+                "description": "General guidance to help you prepare for a hospital visit."
+            },
+            "admission": {
+                "title": "Admission & Discharge",
+                "description": "Learn about the general patient admission and discharge journey."
+            },
+            "rights": {
+                "title": "Patient Rights & Responsibilities",
+                "description": "Understand the principles of respectful and responsible care."
+            },
+            "faqs": {
+                "title": "Frequently Asked Questions",
+                "description": "Find answers to common patient and visitor questions."
+            }
+        }
+    },
+    "visits": {
+        "eyebrow": "BEFORE YOUR VISIT",
+        "title": "Hospital Visits & Registration",
+        "description": "Preparing ahead can help make your hospital visit easier. Consider the following general suggestions:",
+        "points": [
+            "Bring identification if available.",
+            "Bring previous medical records or test results if you have them.",
+            "Prepare a list of medicines you currently take.",
+            "Explain your symptoms and concerns clearly to the healthcare team.",
+            "Ask hospital staff for directions if you are unsure where to go."
+        ]
+    },
+    "admission": {
+        "eyebrow": "YOUR CARE JOURNEY",
+        "title": "Admission & Discharge",
+        "description": "Some patients may need to stay in the hospital for observation, treatment, or further medical care. The healthcare team can explain the recommended care, answer questions, and guide patients and families through the process.",
+        "note": "Admission requirements, discharge arrangements, visiting hours, and other procedures must be confirmed directly with the hospital."
+    },
+    "rights": {
+        "eyebrow": "RESPECTFUL CARE",
+        "title": "Patient Rights & Responsibilities",
+        "description": "Every patient deserves to be treated with dignity and respect. The following are general principles and should be reviewed against the hospital's approved patient policy.",
+        "items": [
+            "Be treated with dignity and respect.",
+            "Receive understandable information about your care.",
+            "Have personal information handled respectfully and confidentially.",
+            "Ask questions and participate in care decisions.",
+            "Provide accurate information about your health.",
+            "Treat healthcare workers and other patients respectfully."
+        ]
+    },
+    "faq": {
+        "eyebrow": "NEED MORE HELP?",
+        "title": "Frequently Asked Questions",
+        "description": "Here are some general answers to questions patients and visitors may have.",
+        "questions": {
+            "whatToBring": {
+                "question": "What should I bring when visiting the hospital?",
+                "answer": "If available, bring identification, previous medical records or test results, and a list of medicines you currently take. Please confirm any specific requirements with the hospital."
+            },
+            "findDepartment": {
+                "question": "How can I find the right department?",
+                "answer": "You can explore the Departments section of this website. Once at the hospital, ask the reception or hospital staff for directions."
+            },
+            "visitingHours": {
+                "question": "Where can I find hospital visiting hours?",
+                "answer": "Please contact the hospital directly to confirm current visiting hours and any visitor requirements."
+            },
+            "emergency": {
+                "question": "What should I do in a medical emergency?",
+                "answer": "Seek immediate medical assistance at the nearest appropriate emergency facility. Do not delay urgent care while browsing this website."
+            },
+            "languages": {
+                "question": "Can I view this website in different languages?",
+                "answer": "Yes. The website provides English, Afaan Oromo, and Amharic language options."
+            }
+        }
+    },
+    "previewNote": "Important: This page currently provides general patient information for website preview purposes. It is not an official statement of hospital policy. All procedures, requirements, and patient policies must be reviewed and approved by Bedelle United Hospital before publication."
+}
+    
+}
+

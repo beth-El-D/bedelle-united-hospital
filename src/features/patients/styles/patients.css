@@ -1,0 +1,393 @@
+.patients-page {
+    background: #f3f7fc;
+    color: #142f68;
+    overflow: hidden;
+}
+
+.patients-hero {
+    min-height: 430px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    background:
+        linear-gradient(90deg, rgba(10, 35, 82, 0.92), rgba(10, 35, 82, 0.55)),
+        url('/images/hospital-hero.webp') center 45% / cover no-repeat;
+}
+
+.patients-hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(120deg,
+            rgba(7, 143, 145, 0.18),
+            transparent 65%);
+}
+
+.patients-hero-content {
+    position: relative;
+    z-index: 1;
+    width: min(1120px, 90%);
+    margin: 0 auto;
+    padding: 80px 0;
+    color: #fff;
+    animation: fadeSlideUp 0.8s ease both;
+}
+
+.patients-eyebrow,
+.patients-section-label {
+    display: inline-block;
+    color: #078f91;
+    font-size: 0.78rem;
+    font-weight: 800;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 14px;
+}
+
+.patients-eyebrow {
+    color: #8de9df;
+}
+
+.patients-hero h1 {
+    max-width: 720px;
+    color: #fff;
+    font-size: clamp(2.4rem, 5vw, 4rem);
+    line-height: 1.12;
+    margin: 0 0 20px;
+}
+
+.patients-hero-content>p {
+    max-width: 650px;
+    color: rgba(255, 255, 255, 0.88);
+    font-size: 1.08rem;
+    line-height: 1.8;
+}
+
+.patients-hero-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    border: 0;
+    border-radius: 8px;
+    padding: 14px 22px;
+    margin-top: 18px;
+    background: #078f91;
+    color: white;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.25s ease;
+}
+
+.patients-hero-button:hover {
+    background: #067778;
+    transform: translateY(-3px);
+}
+
+.patients-intro,
+.patients-resources,
+.patient-information-section,
+.patients-faq-section,
+.patients-preview-note {
+    width: min(1120px, 90%);
+    margin: 0 auto;
+}
+
+.patients-intro {
+    padding-top: 85px;
+    padding-bottom: 45px;
+    text-align: center;
+}
+
+.patients-intro h2,
+.patients-section-heading h2,
+.patient-information-content h2,
+.patients-faq-heading h2 {
+    color: #142f68;
+    font-size: clamp(1.8rem, 3vw, 2.5rem);
+    line-height: 1.25;
+    margin: 0 0 16px;
+}
+
+.patients-intro>p,
+.patients-section-heading p,
+.patients-faq-heading p {
+    max-width: 720px;
+    margin: 0 auto;
+    color: #64748b;
+    line-height: 1.8;
+}
+
+.patients-resources {
+    padding-top: 35px;
+    padding-bottom: 65px;
+}
+
+.patients-section-heading {
+    text-align: center;
+    margin-bottom: 32px;
+}
+
+.patients-resource-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.patient-resource-card {
+    width: 100%;
+    min-height: 145px;
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    padding: 25px;
+    border: 1px solid #e3eaf3;
+    border-radius: 14px;
+    background: #fff;
+    color: inherit;
+    text-align: left;
+    cursor: pointer;
+    transition: transform 0.25s ease, box-shadow 0.25s ease,
+        border-color 0.25s ease;
+}
+
+.patient-resource-card:hover {
+    transform: translateY(-5px);
+    border-color: #078f91;
+    box-shadow: 0 15px 35px rgba(20, 47, 104, 0.09);
+}
+
+.patient-resource-icon {
+    width: 56px;
+    height: 56px;
+    flex-shrink: 0;
+    display: grid;
+    place-items: center;
+    border-radius: 13px;
+    background: #e8f7f6;
+    color: #078f91;
+}
+
+.patient-resource-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.patient-resource-content strong {
+    color: #142f68;
+    font-size: 1.05rem;
+}
+
+.patient-resource-content>span {
+    color: #64748b;
+    font-size: 0.9rem;
+    line-height: 1.6;
+}
+
+.patient-resource-arrow {
+    flex-shrink: 0;
+    color: #078f91;
+    transition: transform 0.25s ease;
+}
+
+.patient-resource-card:hover .patient-resource-arrow {
+    transform: translateX(5px);
+}
+
+.patient-information-section {
+    position: relative;
+    display: grid;
+    grid-template-columns: 100px 1fr;
+    gap: 35px;
+    padding-top: 65px;
+    padding-bottom: 65px;
+    scroll-margin-top: 100px;
+}
+
+.patient-information-alt {
+    width: 100%;
+    padding-left: max(5%, calc((100% - 1120px) / 2));
+    padding-right: max(5%, calc((100% - 1120px) / 2));
+    background: #eaf2f8;
+}
+
+.patient-information-number {
+    color: rgba(7, 143, 145, 0.2);
+    font-size: 4.5rem;
+    font-weight: 800;
+    line-height: 1;
+}
+
+.patient-information-content {
+    max-width: 850px;
+}
+
+.patient-information-content>p {
+    color: #64748b;
+    line-height: 1.9;
+    margin-bottom: 22px;
+}
+
+.patient-information-content ul {
+    padding-left: 22px;
+    color: #475569;
+    line-height: 2;
+}
+
+.patient-info-highlight {
+    padding: 18px 22px;
+    border-left: 4px solid #078f91;
+    border-radius: 6px;
+    background: #fff;
+    color: #475569;
+    line-height: 1.8;
+}
+
+.patient-rights-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+    margin-top: 25px;
+}
+
+.patient-right-card {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 17px;
+    border: 1px solid #e3eaf3;
+    border-radius: 10px;
+    background: #fff;
+    color: #475569;
+    line-height: 1.6;
+}
+
+.patient-right-card svg {
+    flex-shrink: 0;
+    color: #078f91;
+    margin-top: 2px;
+}
+
+.patients-faq-section {
+    padding-top: 85px;
+    padding-bottom: 75px;
+    scroll-margin-top: 100px;
+}
+
+.patients-faq-heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.patient-faq-list {
+    max-width: 850px;
+    margin: 0 auto;
+    display: grid;
+    gap: 13px;
+}
+
+.patient-faq-item {
+    overflow: hidden;
+    border: 1px solid #e3eaf3;
+    border-radius: 10px;
+    background: #fff;
+    transition: border-color 0.25s ease;
+}
+
+.patient-faq-item.is-open {
+    border-color: #078f91;
+}
+
+.patient-faq-question {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 18px;
+    padding: 21px 23px;
+    border: 0;
+    background: transparent;
+    color: #142f68;
+    font-size: 1rem;
+    font-weight: 700;
+    text-align: left;
+    cursor: pointer;
+}
+
+.patient-faq-chevron {
+    flex-shrink: 0;
+    color: #078f91;
+    transition: transform 0.25s ease;
+}
+
+.patient-faq-item.is-open .patient-faq-chevron {
+    transform: rotate(180deg);
+}
+
+.patient-faq-answer {
+    padding: 0 23px 22px;
+    color: #64748b;
+    line-height: 1.8;
+    animation: fadeSlideUp 0.25s ease both;
+}
+
+.patients-preview-note {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    padding: 22px;
+    margin-bottom: 65px;
+    border: 1px solid #bce8e2;
+    border-radius: 10px;
+    background: #e8f7f6;
+    color: #315c64;
+}
+
+.patients-preview-note svg {
+    flex-shrink: 0;
+    color: #078f91;
+}
+
+.patients-preview-note p {
+    margin: 0;
+    line-height: 1.8;
+}
+
+@media (max-width: 700px) {
+    .patients-hero {
+        min-height: 390px;
+    }
+
+    .patients-hero-content {
+        padding: 65px 0;
+    }
+
+    .patients-resource-grid,
+    .patient-rights-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .patient-information-section {
+        grid-template-columns: 1fr;
+        gap: 15px;
+        padding-top: 45px;
+        padding-bottom: 45px;
+    }
+
+    .patient-information-alt {
+        padding-left: 5%;
+        padding-right: 5%;
+    }
+
+    .patient-information-number {
+        font-size: 3rem;
+    }
+
+    .patient-resource-card {
+        padding: 20px;
+    }
+
+    .patients-preview-note {
+        margin-bottom: 40px;
+    }
+}

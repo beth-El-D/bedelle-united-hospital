@@ -1,0 +1,158 @@
+.department-detail-page {
+    min-height: 70vh;
+    background: #f3f7fc;
+}
+
+.department-detail-container {
+    width: min(1120px, calc(100% - 40px));
+    margin: 0 auto;
+}
+
+.department-detail-hero {
+    position: relative;
+    padding: 75px 0 85px;
+    overflow: hidden;
+    background: linear-gradient(120deg, #142f68, #174b79);
+    color: #ffffff;
+}
+
+.department-detail-hero::after {
+    position: absolute;
+    right: -100px;
+    bottom: -220px;
+    width: 430px;
+    height: 430px;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 50%;
+    content: "";
+}
+
+.department-back-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    margin-bottom: 38px;
+    color: #ffffff;
+    font-weight: 650;
+    text-decoration: none;
+    transition: gap 0.25s ease;
+}
+
+.department-back-link:hover {
+    gap: 14px;
+    color: #8de9df;
+}
+
+.department-detail-icon {
+    display: flex;
+    width: 70px;
+    height: 70px;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 25px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 20px;
+    background: rgba(255, 255, 255, 0.12);
+    color: #8de9df;
+}
+
+.department-detail-eyebrow,
+.department-detail-small-label {
+    display: block;
+    margin-bottom: 14px;
+    color: #8de9df;
+    font-size: 0.78rem;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.department-detail-hero h1 {
+    max-width: 800px;
+    margin: 0 0 18px;
+    font-size: clamp(2.2rem, 5vw, 3.6rem);
+    font-weight: 800;
+    line-height: 1.15;
+    animation: fadeSlideUp 0.7s ease both;
+}
+
+.department-detail-hero p {
+    max-width: 720px;
+    margin: 0;
+    color: rgba(255, 255, 255, 0.82);
+    font-size: 1.05rem;
+    line-height: 1.8;
+    animation: fadeSlideUp 0.9s ease both;
+}
+
+.department-detail-content {
+    padding: 75px 20px 95px;
+}
+
+.department-information-card {
+    max-width: 850px;
+    margin: 0 auto;
+    padding: 45px;
+    border: 1px solid #e5edf5;
+    border-radius: 20px;
+    background: #ffffff;
+    box-shadow: 0 12px 35px rgba(20, 47, 104, 0.06);
+    animation: fadeSlideUp 0.8s ease both;
+}
+
+.department-detail-small-label {
+    color: #078f91;
+}
+
+.department-information-card h2 {
+    margin: 0 0 18px;
+    color: #142f68;
+    font-size: clamp(1.7rem, 3vw, 2.2rem);
+}
+
+.department-information-card p {
+    color: #64748b;
+    font-size: 1rem;
+    line-height: 1.9;
+}
+
+.department-placeholder-note {
+    margin-top: 25px;
+    padding: 18px 20px;
+    border-left: 4px solid #078f91;
+    border-radius: 5px;
+    background: #eef8f8;
+}
+
+.department-contact-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 18px;
+    padding: 14px 22px;
+    border-radius: 8px;
+    background: #078f91;
+    color: #ffffff;
+    font-weight: 700;
+    text-decoration: none;
+    transition: background 0.25s ease, transform 0.25s ease;
+}
+
+.department-contact-link:hover {
+    transform: translateY(-3px);
+    background: #142f68;
+    color: #ffffff;
+}
+
+@media (max-width: 600px) {
+    .department-detail-hero {
+        padding: 55px 0 65px;
+    }
+
+    .department-information-card {
+        padding: 28px 22px;
+    }
+
+    .department-detail-content {
+        padding: 50px 0 65px;
+    }
+}

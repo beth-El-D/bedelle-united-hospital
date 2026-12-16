@@ -1,0 +1,101 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Ethiopic:wght@400;500;600;700&display=swap');
+
+:root {
+  font-family: 'Inter', 'Noto Sans Ethiopic', sans-serif;
+
+  color: #1E293B;
+  background: #FFFFFF;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  /* Hospital brand colors */
+  --color-primary: #102B68;
+  --color-primary-dark: #0A1D49;
+  --color-secondary: #078F91;
+  --color-secondary-light: #E7F6F5;
+
+  /* Background colors */
+  --color-background: #F3F7FB;
+  --color-white: #FFFFFF;
+
+  /* Text colors */
+  --color-text: #1E293B;
+  --color-muted: #64748B;
+
+  /* Borders */
+  --color-border: #E2E8F0;
+
+  /* Typography */
+  --font-primary: 'Inter', sans-serif;
+  --font-ethiopic: 'Noto Sans Ethiopic', sans-serif;
+
+  /* Layout */
+  --container-width: 1200px;
+  --header-height: 84px;
+
+  /* Border radius */
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 22px;
+
+  /* Shadows */
+  --shadow-sm: 0 2px 8px rgba(16, 43, 104, 0.06);
+  --shadow-md: 0 8px 24px rgba(16, 43, 104, 0.10);
+
+  font-optical-sizing: auto;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  font-family: var(--font-primary);
+  color: var(--color-text);
+  background: var(--color-white);
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+ul {
+  list-style: none;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+::selection {
+  background: var(--color-secondary);
+  color: white;
+}
