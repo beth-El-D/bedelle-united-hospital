@@ -12,6 +12,7 @@ import {
     type NewsArticle,
 } from '../data/newsData';
 import '../styles/news.css';
+import SEO from '../../../components/seo/SEO';
 
 type NewsFilter =
     | 'all'
@@ -38,6 +39,10 @@ const NewsPage = () => {
 
     return (
         <main className="news-page">
+            <SEO
+                title={t('home.news.title')}
+                description={t('home.news.description')}
+            />
             <section className="news-page-hero">
                 <div className="news-page-hero-content">
                     <Link to="/" className="news-back-home">

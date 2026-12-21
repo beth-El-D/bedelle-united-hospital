@@ -5,6 +5,8 @@ import {
     Phone,
     Mail,
     Globe,
+    ArrowUp,
+    HeartPulse,
 } from 'lucide-react';
 
 import { useTranslation } from 'react-i18next';
@@ -13,65 +15,115 @@ import { navigationItems } from '../../config/navigation';
 const Footer = () => {
     const { t } = useTranslation();
 
+    const handleBackToTop = () => {
+        window.scrollTo({
+            top: 0,
+            behavior: 'smooth',
+        });
+    };
+
     return (
         <footer className="hospital-footer">
             <div className="container footer-grid">
 
+                {/* Hospital Branding */}
                 <div className="footer-about">
-                    <img
-                        src="/logo.png"
-                        alt="Bedelle United Hospital"
-                        className="footer-logo"
-                    />
+                    <Link to="/" className="footer-brand">
+                        <img
+                            src="/logo.png"
+                            alt="Bedelle United Hospital"
+                            className="footer-logo"
+                        />
+
+                        <span>Bedelle United Hospital</span>
+                    </Link>
 
                     <p>{t('footer.description')}</p>
+
+                    <div className="footer-brand-tagline">
+                        <HeartPulse size={18} />
+                        <span>{t('footer.tagline')}</span>
+                    </div>
                 </div>
 
+                {/* Quick Navigation */}
                 <div className="footer-links">
                     <h3>{t('footer.quickLinks')}</h3>
 
-                    {navigationItems.map((item) => (
-                        <Link key={item.key} to={item.path}>
-                            {t(`navigation.${item.key}`)}
-                        </Link>
-                    ))}
+                    <div className="footer-link-list">
+                        {navigationItems.map((item) => (
+                            <Link
+                                key={item.key}
+                                to={item.path}
+                            >
+                                {t(`navigation.${item.key}`)}
+                            </Link>
+                        ))}
+                    </div>
                 </div>
 
+                {/* Contact Information */}
                 <div className="footer-contact">
                     <h3>{t('footer.contactUs')}</h3>
 
-                    <p>
-                        <MapPin size={17} />
-                        {t('footer.location')}
-                    </p>
+                    <div className="footer-contact-list">
+                        <div className="footer-contact-item">
+                            <MapPin size={19} />
+                            <span>{t('footer.location')}</span>
+                        </div>
 
-                    <p>
-                        <Phone size={17} />
-                        Contact information to be confirmed
-                    </p>
+                        <div className="footer-contact-item">
+                            <Phone size={19} />
+                            <span>{t('footer.phonePending')}</span>
+                        </div>
 
-                    <p>
-                        <Mail size={17} />
-                        Official email to be confirmed
-                    </p>
+                        <div className="footer-contact-item">
+                            <Mail size={19} />
+                            <span>{t('footer.emailPending')}</span>
+                        </div>
+                    </div>
+
+                    <Link
+                        to="/contact"
+                        className="footer-contact-link"
+                    >
+                        {t('footer.getInTouch')}
+                    </Link>
                 </div>
 
+                {/* Social Media */}
                 <div className="footer-social">
                     <h3>{t('footer.followUs')}</h3>
 
-                    <div className="social-links">
+                    <div className="footer-social-message">
                         <Globe size={22} />
-                        <span>Official social media links coming soon</span>
+                        <p>{t('footer.socialPending')}</p>
                     </div>
+
+                    <p className="footer-social-description">
+                        {t('footer.socialDescription')}
+                    </p>
                 </div>
 
             </div>
 
+            {/* Copyright */}
             <div className="footer-bottom">
-                <div className="container">
+                <div className="container footer-bottom-content">
                     <p>
-                        © {new Date().getFullYear()} {t('footer.copyright')}
+                        © {new Date().getFullYear()}{' '}
+                        {t('footer.copyright')}
                     </p>
+
+                    <button
+                        type="button"
+                        className="footer-back-to-top"
+                        onClick={handleBackToTop}
+                        aria-label={t('footer.backToTop')}
+                    >
+                        <span>{t('footer.backToTop')}</span>
+                        <ArrowUp size={17} />
+                    </button>
                 </div>
             </div>
         </footer>

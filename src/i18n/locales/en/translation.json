@@ -22,7 +22,14 @@
         "contactUs": "Contact Us",
         "followUs": "Follow Us",
         "location": "Bedelle, Oromia, Ethiopia",
-        "copyright": "Bedelle United Hospital. All rights reserved."
+        "copyright": "Bedelle United Hospital. All rights reserved.",
+        "tagline": "Committed to caring for our community",
+        "phonePending": "Phone number to be confirmed",
+        "emailPending": "Official email to be confirmed",
+        "getInTouch": "Get in touch",
+        "socialPending": "Official social media accounts coming soon",
+        "socialDescription": "Stay connected with us as we continue to improve our online presence.",
+        "backToTop": "Back to top"
     }
 
     ,
@@ -384,7 +391,100 @@
         }
     },
     "previewNote": "Important: This page currently provides general patient information for website preview purposes. It is not an official statement of hospital policy. All procedures, requirements, and patient policies must be reviewed and approved by Bedelle United Hospital before publication."
-}
+},
+
+
+    "contact": {
+        "hero": {
+            "eyebrow": "WE ARE HERE TO HELP",
+            "title": "Get in Touch With Us",
+            "description": "Whether you have a question, need information, or want to connect with our team, we are here to help.",
+            "button": "Explore Contact Information"
+        },
+        "info": {
+            "eyebrow": "CONTACT INFORMATION",
+            "heading": "How Can You Reach Us?",
+            "description": "Our contact details will be published here once confirmed by the hospital.",
+            "pending": "To be confirmed",
+            "address": {
+                "title": "Hospital Address"
+            },
+            "phone": {
+                "title": "Phone Number"
+            },
+            "email": {
+                "title": "Email Address"
+            },
+            "hours": {
+                "title": "Working Hours"
+            }
+        },
+        "location": {
+            "eyebrow": "FIND OUR LOCATION",
+            "title": "Visit Bedelle United Hospital",
+            "description": "We look forward to welcoming you. Confirmed directions and location details will be provided here.",
+            "addressLabel": "Hospital Location",
+            "mapTitle": "Hospital Location Map",
+            "mapDescription": "An interactive map will be available after the hospital's exact location is verified.",
+            "mapPending": "Location awaiting confirmation",
+            "demoAddress": "Addis Ababa, Ethiopia (temporary demo location)",
+            "note": "This is a demonstration location, not the verified address of Bedelle United Hospital.",
+            "directions": "Explore on Google Maps"
+        },
+        "emergency": {
+            "label": "IMPORTANT HEALTH INFORMATION",
+            "title": "Need Urgent Medical Attention?",
+            "description": "If you or someone nearby needs urgent medical attention, do not delay seeking appropriate medical care.",
+            "instruction": "Please seek immediate assistance at the nearest appropriate emergency medical facility."
+        },
+        "form": {
+            "eyebrow": "SEND US A MESSAGE",
+            "title": "We Would Love to Hear From You",
+            "description": "Use the form below to prepare your message or enquiry.",
+            "name": "Full Name",
+            "namePlaceholder": "Enter your full name",
+            "email": "Email Address",
+            "emailPlaceholder": "Enter your email address",
+            "subject": "Subject",
+            "subjectPlaceholder": "What is your message about?",
+            "message": "Your Message",
+            "messagePlaceholder": "Write your message here...",
+            "submit": "Submit Message",
+            "previewMessage": "Preview only: your message has not been sent. The hospital's messaging service has not yet been connected.",
+            "successMessage": "Your message has been sent successfully to the demo inbox. Thank you!",
+            "errorMessage": "We could not send your message. Please check the configuration or try again later.",
+            "sending": "Sending...",
+            "disclaimer": "This is a demonstration contact service, not the hospital's official communication channel. Do not include medical records, sensitive personal information, or urgent medical requests."
+            
+        }
+
+
+    },
+    "testimonials": {
+        "eyebrow": "Patient Stories",
+        "title": "Care That Makes a Difference",
+        "description": "Every patient's experience matters. We look forward to sharing genuine stories and feedback from our community.",
+        "contactButton": "Contact Us",
+        "demoLabel": "Preview",
+        "patientStories": "Patient Stories",
+        "comingSoon": "Coming soon",
+        "notice": "This section is currently a design preview. Genuine patient feedback will be published only with appropriate permission and approval.",
+        "cards": {
+            "first": {
+                "title": "Your Story Matters",
+                "description": "This space will feature an approved patient story about their healthcare experience."
+            },
+            "second": {
+                "title": "Experiences Worth Sharing",
+                "description": "We look forward to sharing genuine feedback from members of our community."
+            },
+            "third": {
+                "title": "Building Trust Together",
+                "description": "Approved patient experiences will help visitors better understand our approach to care."
+            }
+        }
+    }
+
     
 }
 

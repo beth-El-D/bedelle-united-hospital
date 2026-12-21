@@ -2,6 +2,7 @@ import '../styles/departments.css';
 import { Link, useParams } from 'react-router-dom';
 import { ArrowLeft, ArrowRight, Building2 } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
+import SEO from '../../../components/seo/SEO';
 
 const departmentKeys = [
     'generalMedicine',
@@ -39,9 +40,13 @@ const DepartmentDetailPage = () => {
     const key = departmentId as DepartmentKey;
     const title = t(`home.departments.items.${key}.title`);
     const description = t(`home.departments.items.${key}.description`);
-
+    const seoDescription = `${description} ${t('home.departments.confirmationNote')}`;
     return (
         <main className="department-detail-page">
+            <SEO
+                title={title}
+                description={seoDescription}
+            />
             <div className="department-detail-hero">
                 <div className="department-detail-container">
                     <Link to="/departments" className="department-back-link">

@@ -4,6 +4,7 @@ import PatientResourceCard from '../components/PatientResourceCard';
 import FAQAccordion from '../components/FAQAccordion';
 import { patientResources } from '../data/patientResources';
 import '../styles/patients.css';
+import SEO from '../../../components/seo/SEO';
 
 const PatientInformationPage = () => {
     const { t } = useTranslation();
@@ -17,6 +18,10 @@ const PatientInformationPage = () => {
 
     return (
         <main className="patients-page">
+            <SEO
+                title={t('patients.hero.title')}
+                description={t('patients.hero.description')}
+            />
             <section className="patients-hero">
                 <div className="patients-hero-overlay" />
 

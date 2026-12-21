@@ -22,7 +22,14 @@
         "contactUs": "Nu Qunnamaa",
         "followUs": "Nu Hordofaa",
         "location": "Beddellee, Oromiyaa, Itoophiyaa",
-        "copyright": "Hospitaala Tokkummaa Beddellee. Mirgi hundi eegamaadha."
+        "copyright": "Hospitaala Tokkummaa Beddellee. Mirgi hundi eegamaadha.",
+        "tagline": "Hawaasa keenya kunuunsuuf kutannoo qabna",
+        "phonePending": "Lakkoofsi bilbilaa ni mirkanaa'a",
+        "emailPending": "Imeelii ofiisaa ni mirkanaa'a",
+        "getInTouch": "Nu qunnamaa",
+        "socialPending": "Herreegni miidiyaa hawaasaa ofiisaa dhiheenyatti ni dhufa",
+        "socialDescription": "Yeroo tajaajila dijitaalaa keenya fooyyessinu nu waliin wal qunnamaa.",
+        "backToTop": "Gara gubbaatti deebi'i"
     }
 
     ,
@@ -380,5 +387,96 @@
         }
     },
     "previewNote": "Hubachiisa: Fuulli kun yeroo ammaa kaayyoo agarsiisa marsariitiif odeeffannoo waliigalaa qofa dhiyeessa. Imaammata ofiisaa hospitaalichaa miti. Adeemsi, ulaagaaleen fi imaammatni dhukkubsattootaa hundi maxxanfamuu isaanii dura Hospitaala Gamtaa Beddelleetiin ilaalamuu fi raggaasifamuu qabu."
-}
+},
+
+    "contact": {
+        "hero": {
+            "eyebrow": "NU GARGAARUUF AS JIRRA",
+            "title": "Nu Waliin Wal Qunnamaa",
+            "description": "Gaaffii yoo qabaattan, odeeffannoo yoo barbaaddan ykn garee keenya waliin wal qunnamuu yoo barbaaddan, isin gargaaruuf qophiidha.",
+            "button": "Odeeffannoo Qunnamtii Ilaalaa"
+        },
+        "info": {
+            "eyebrow": "ODEEFFANNOO QUNNAMTII",
+            "heading": "Akkamitti Nu Qunnamuu Dandeessu?",
+            "description": "Odeeffannoon qunnamtii hospitaalichaa erga mirkanaa'ee booda asitti ni maxxanfama.",
+            "pending": "Mirkanaa'uu qaba",
+            "address": {
+                "title": "Teessoo Hospitaalaa"
+            },
+            "phone": {
+                "title": "Lakkoofsa Bilbilaa"
+            },
+            "email": {
+                "title": "Teessoo Imeelii"
+            },
+            "hours": {
+                "title": "Sa'aatii Hojii"
+            }
+        },
+        "location": {
+            "eyebrow": "IDDOO KEENYA ARGUU",
+            "title": "Hospitaala Gamtaa Beddellee Daawwadhaa",
+            "description": "Isin simachuuf hawwii qabna. Qajeelfamni daandii fi odeeffannoon iddoon hospitaalichaa erga mirkanaa'ee booda asitti ni dhiyaata.",
+            "addressLabel": "Iddoo Hospitaalichaa",
+            "mapTitle": "Kaartaa Iddoo Hospitaalichaa",
+            "mapDescription": "Iddoon sirrii hospitaalichaa erga mirkanaa'ee booda kaartaan socho'aa ni jiraata.",
+            "mapPending": "Iddoon mirkanaa'aa jira",
+            "demoAddress": "Finfinnee, Itoophiyaa (iddoo yeroo agarsiisaaf)",
+            "note": "Kun iddoo agarsiisaaf qofa; teessoo mirkanaa'aa Hospitaala Gamtaa Beddellee miti.",
+            "directions": "Google Maps irratti ilaalaa"
+            
+        },
+        "emergency": {
+            "label": "ODEEFFANNOO FAYYAA BARBAACHISAA",
+            "title": "Gargaarsa Yaalaa Ariifachiisaa Barbaadduu?",
+            "description": "Isin ykn namni isin bira jiru gargaarsa yaalaa ariifachiisaa yoo barbaade, tajaajila yaalaa barbaachisaa argachuu hin tursiifinaa.",
+            "instruction": "Dafaa gara dhaabbata yaalaa ariifachiisaa isinitti dhihoo ta'etti deemuun gargaarsa argadhaa."
+        },
+        "form": {
+            "eyebrow": "ERGA NUTTI ERGAA",
+            "title": "Ergaa Keessan Dhaggeeffachuu Ni Barbaanna",
+            "description": "Ergaa ykn gaaffii keessan qopheessuuf unka armaan gadii fayyadamaa.",
+            "name": "Maqaa Guutuu",
+            "namePlaceholder": "Maqaa keessan guutuu galchaa",
+            "email": "Teessoo Imeelii",
+            "emailPlaceholder": "Teessoo imeelii keessan galchaa",
+            "subject": "Mata Duree",
+            "subjectPlaceholder": "Ergaan keessan waa'ee maalii?",
+            "message": "Ergaa Keessan",
+            "messagePlaceholder": "Ergaa keessan asitti barreessaa...",
+            "submit": "Ergaa Galchaa",
+            "previewMessage": "Agarsiisa qofa: ergaan keessan hin ergamne. Tajaajilli ergaa hospitaalichaa ammaaf hin walqabsiifamne.",
+            "successMessage": "Ergaan keessan gara imeelii agarsiisaa milkaa'inaan ergameera. Galatoomaa!",
+            "errorMessage": "Ergaa keessan erguu hin dandeenye. Qindaa'ina isaa mirkaneessaa ykn irra deebi'aa yaalaa.",
+            "sending": "Ergaa ergaa jira...",
+            "disclaimer": "Kun tajaajila qunnamtii agarsiisaa ti; karaa qunnamtii ofiisaa hospitaalichaa miti. Galmee yaalaa ykn odeeffannoo dhuunfaa iccitii hin galchinaa."
+            
+        }
+    },
+    "testimonials": {
+        "eyebrow": "Seenaa Dhukkubsattootaa",
+        "title": "Kunuunsa Garaagarummaa Uumu",
+        "description": "Muuxannoon dhukkubsataa hundi barbaachisaa dha. Seenaa fi yaada dhugaa hawaasa keenya irraa argamu qooduu ni hawwina.",
+        "contactButton": "Nu Qunnamaa",
+        "demoLabel": "Fakkeenya",
+        "patientStories": "Seenaa Dhukkubsattootaa",
+        "comingSoon": "Dhiheenyatti",
+        "notice": "Kutaan kun ammaaf fakkeenya dizaayinii dha. Yaadni dhukkubsattootaa dhugaan hayyamaa fi mirkaneessa barbaachisaa erga argatee booda qofa ni maxxanfama.",
+        "cards": {
+            "first": {
+                "title": "Seenaa Keessan Barbaachisaa Dha",
+                "description": "Bakka kana irratti seenaa dhukkubsataa hayyamame kan muuxannoo yaalaa isaa ibsu ni argitu."
+            },
+            "second": {
+                "title": "Muuxannoo Qooduun Gatii Qaba",
+                "description": "Yaada dhugaa miseensota hawaasa keenyaa irraa argamu qooduuf ni hawwina."
+            },
+            "third": {
+                "title": "Waliin Amanamummaa Ijaaruu",
+                "description": "Muuxannoon dhukkubsattootaa hayyamame daawwattoonni tajaajila keenya akka hubatan ni gargaara."
+            }
+        }
+    }
+
 }

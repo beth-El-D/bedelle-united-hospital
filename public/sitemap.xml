@@ -1,0 +1,62 @@
+
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+
+    <!-- Main pages -->
+    <url>
+        <loc>https://bedelle-united-hospital-jc8e.vercel.app/</loc>
+    </url>
+    <url>
+        <loc>https://bedelle-united-hospital-jc8e.vercel.app/about</loc>
+    </url>
+    <url>
+        <loc>https://bedelle-united-hospital-jc8e.vercel.app/services</loc>
+    </url>
+    <url>
+        <loc>https://bedelle-united-hospital-jc8e.vercel.app/doctors</loc>
+    </url>
+    <url>
+        <loc>https://bedelle-united-hospital-jc8e.vercel.app/patients</loc>
+    </url>
+    <url>
+        <loc>https://bedelle-united-hospital-jc8e.vercel.app/news</loc>
+    </url>
+    <url>
+        <loc>https://bedelle-united-hospital-jc8e.vercel.app/contact</loc>
+    </url>
+    <url>
+        <loc>https://bedelle-united-hospital-jc8e.vercel.app/departments</loc>
+    </url>
+
+    <!-- Department details -->
+    <url>
+        <loc>https://bedelle-united-hospital-jc8e.vercel.app/departments/generalMedicine</loc>
+    </url>
+    <url>
+        <loc>https://bedelle-united-hospital-jc8e.vercel.app/departments/surgery</loc>
+    </url>
+    <url>
+        <loc>https://bedelle-united-hospital-jc8e.vercel.app/departments/pediatrics</loc>
+    </url>
+    <url>
+        <loc>https://bedelle-united-hospital-jc8e.vercel.app/departments/obstetrics</loc>
+    </url>
+    <url>
+        <loc>https://bedelle-united-hospital-jc8e.vercel.app/departments/laboratory</loc>
+    </url>
+    <url>
+        <loc>https://bedelle-united-hospital-jc8e.vercel.app/departments/radiology</loc>
+    </url>
+
+    <!-- News articles -->
+    <url>
+        <loc>https://bedelle-united-hospital-jc8e.vercel.app/news/hospital-announcement</loc>
+    </url>
+    <url>
+        <loc>https://bedelle-united-hospital-jc8e.vercel.app/news/community-health-information</loc>
+    </url>
+    <url>
+        <loc>https://bedelle-united-hospital-jc8e.vercel.app/news/patient-visit-guidance</loc>
+    </url>
+
+</urlset>

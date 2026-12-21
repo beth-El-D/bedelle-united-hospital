@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://bedelle-united-hospital-jc8e.vercel.app/sitemap.xml

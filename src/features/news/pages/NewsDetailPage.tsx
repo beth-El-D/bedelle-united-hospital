@@ -8,6 +8,7 @@ import { useTranslation } from 'react-i18next';
 import { newsArticles } from '../data/newsData';
 import '../styles/news.css';
 import '../../home/styles/home.css';
+import SEO from '../../../components/seo/SEO';
 
 const NewsDetailPage = () => {
     const { articleId } = useParams<{ articleId: string }>();
@@ -41,8 +42,17 @@ const NewsDetailPage = () => {
     const articleTranslationKey =
         `home.news.articles.${article.id}`;
 
+    const articleTitle = t(`${articleTranslationKey}.title`);
+    const articleDescription = t(`${articleTranslationKey}.excerpt`);
+
     return (
         <main className="news-detail-page">
+            <SEO
+                title={articleTitle}
+                description={articleDescription}
+                image={article.image}
+                type="article"
+            />
             <div className="news-detail-container">
                 <Link to="/news" className="news-detail-back">
                     <ArrowLeft size={17} />
