@@ -3,7 +3,7 @@ import {
     MapPin,
     Phone,
     Mail,
-    Clock,
+    UserRound,
 } from 'lucide-react';
 
 export const contactInfo = [
@@ -11,28 +11,24 @@ export const contactInfo = [
         id: 'address',
         icon: MapPin,
         titleKey: 'contact.info.address.title',
-        value: '',
-        fallbackKey: 'contact.info.pending',
+        valueKey: 'contact.info.address.value',
+    },
+    {
+        id: 'contact',
+        icon: UserRound,
+        titleKey: 'contact.info.contact.title',
+        valueKey: 'contact.info.contact.value',
     },
     {
         id: 'phone',
         icon: Phone,
         titleKey: 'contact.info.phone.title',
-        value: '',
-        fallbackKey: 'contact.info.pending',
+        valueKey: 'contact.info.phone.value',
     },
     {
         id: 'email',
         icon: Mail,
         titleKey: 'contact.info.email.title',
-        value: '',
-        fallbackKey: 'contact.info.pending',
-    },
-    {
-        id: 'hours',
-        icon: Clock,
-        titleKey: 'contact.info.hours.title',
-        value: '',
-        fallbackKey: 'contact.info.pending',
+        valueKey: 'contact.info.email.value',
     },
 ];

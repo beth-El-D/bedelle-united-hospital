@@ -1,6 +1,10 @@
 {
+    "hospital": {
+        "name": "Hospitaala Waliigalaa Haji Abdalla",
+        "aboutDescription": "Waa'ee kana caalaatti baradhaa"
+    },
     "topbar": {
-        "location": "Beddellee, Oromiyaa, Itoophiyaa",
+        "location": "KEBELE 15, JIGJIGA, SOMALI REGION, Ethiopia",
         "workingHours": "Hawaasa keenya tajaajiluu",
         "emergency": "Tajaajila Hatattamaa"
     },
@@ -21,11 +25,12 @@
         "quickLinks": "Geessitoota Ariifachiisoo",
         "contactUs": "Nu Qunnamaa",
         "followUs": "Nu Hordofaa",
-        "location": "Beddellee, Oromiyaa, Itoophiyaa",
-        "copyright": "Hospitaala Tokkummaa Beddellee. Mirgi hundi eegamaadha.",
+        "location": "KEBELE 15, JIGJIGA, SOMALI REGION, Ethiopia",
+        "copyright": "Hospitaala Waliigalaa Haji Abdalla. Mirgi hundi eegamaadha.",
         "tagline": "Hawaasa keenya kunuunsuuf kutannoo qabna",
-        "phonePending": "Lakkoofsi bilbilaa ni mirkanaa'a",
-        "emailPending": "Imeelii ofiisaa ni mirkanaa'a",
+        "contactPerson": "CONTACT: AHMED DAGANE, CEO",
+        "phone": "PHONE: +251 971 713 170",
+        "email": "EMAIL: Hajiabdallageneralhospital@gmail.com",
         "getInTouch": "Nu qunnamaa",
         "socialPending": "Herreegni miidiyaa hawaasaa ofiisaa dhiheenyatti ni dhufa",
         "socialDescription": "Yeroo tajaajila dijitaalaa keenya fooyyessinu nu waliin wal qunnamaa.",
@@ -35,7 +40,7 @@
     ,
     "home": {
         "hero": {
-            "eyebrow": "BAGA NAGAAN HOSPITAALA BEDELLEE UNITED",
+            "eyebrow": "BAGA NAGAAN HOSPITAALA WALIIGALAA HAJI ABDALLA",
             "title": "Fayyaan Keessan Dursa Keenya",
             "description": "Hawaasa keenyaaf kunuunsa fayyaa gara-laafinaa fi tajaajila yaalaa qulqullina qabu kennuuf kutannoo qabna. Fayyaan keessan dursa keenya.",
             "primaryButton": "Tajaajiloota Keenya Ilaalaa",
@@ -45,7 +50,7 @@
         "intro": {
             "eyebrow": "WAA'EE HOSPITAALA KEENYAA",
             "title": "Kunuunsa Fayyaa Jaalalaa fi Kutannoodhaan",
-            "description": "Baga gara Hospitaala Bedellee United dhuftan. Hawaasni keenya odeeffannoo barbaachisaa hospitaalaa, tajaajiloota fayyaa fi qabeenya dhukkubsattootaa akka argatu gargaaruuf as jirra.",
+            "description": "Baga gara Hospitaala Waliigalaa Haji Abdalla dhuftan. Hawaasni keenya odeeffannoo barbaachisaa hospitaalaa, tajaajiloota fayyaa fi qabeenya dhukkubsattootaa akka argatu gargaaruuf as jirra.",
             "descriptionTwo": "Tajaajiloota argaman, kutaa hospitaalaa fi odeeffannoo daawwannaa keessaniif barbaachisu baruuf marsariitii keenya daawwadhaa.",
             "button": "Dabalataan Baradhaa",
             "imageAlt": "Ogeessota fayyaa hospitaala ammayyaa keessatti"
@@ -75,7 +80,7 @@
 "medicalServices": {
     "eyebrow": "TJAJILA FAYYAA KEENYA",
     "title": "Tajaajiloota Fayyaa",
-    "description": "Waa'ee tajaajiloota fayyaa Hospitaala Waliigalaa Bedelle keessatti argamuu danda'anii odeeffannoo ilaalaa.",
+    "description": "Waa'ee tajaajiloota fayyaa Hospitaala Waliigalaa Haji Abdalla keessatti argamuu danda'anii odeeffannoo ilaalaa.",
     "learnMore": "Dabalata Baradhu",
     "viewAll": "Tajaajiloota Hunda Ilaali",
     "items": {
@@ -157,7 +162,7 @@
         },
         "accessibility": {
             "title": "Afaanota Hedduun",
-            "description": "Odeeffannoo marsariitichaa Afaan Ingiliffaa, Afaan Oromoo fi Afaan Amaaraatiin argadhaa."
+            "description": "Odeeffannoo marsariitichaa Afaan Ingiliffaa, Afaan Oromoo, Afaan Amaaraa, Afaan Somaalee fi Afaan Tigireetiin argadhaa."
         }
     }
 },
@@ -197,12 +202,12 @@
     "articles": {
         "hospital-announcement": {
             "title": "Beeksisa Hospitaalaa",
-            "excerpt": "Beeksisa barbaachisaa fi odeeffannoo ofiisaa Hospitaala Waliigalaa Bedellee irraa argadhaa.",
+            "excerpt": "Beeksisa barbaachisaa fi odeeffannoo ofiisaa Hospitaala Waliigalaa Haji Abdalla irraa argadhaa.",
             "imageAlt": "Gamoo hospitaalaa fi naannoo isaa",
 
             "hospital-announcement": {
                 "title": "Beeksisa Hospitaalaa",
-                "excerpt": "Beeksisa barbaachisaa fi odeeffannoo ofiisaa Hospitaala Waliigalaa Bedellee irraa argadhaa.",
+                "excerpt": "Beeksisa barbaachisaa fi odeeffannoo ofiisaa Hospitaala Waliigalaa Haji Abdalla irraa argadhaa.",
                 "imageAlt": "Gamoo hospitaalaa fi naannoo isaa",
                 "body": "Fuulli fakkeenyaa kun akkaataa beeksisoonni ofiisaa hospitaalaa itti dhiyaatan agarsiisa. Beeksisoonni barbaachisoo, haaromsi tajaajilaa fi odeeffannoon ofiisaa biroo erga hospitaalaan mirkanaa'anii booda asitti maxxanfamuu danda'u."
             },
@@ -226,7 +231,7 @@
 
             "hospital-announcement": {
                 "title": "Beeksisa Hospitaalaa",
-                "excerpt": "Beeksisa barbaachisaa fi odeeffannoo ofiisaa Hospitaala Waliigalaa Bedellee irraa argadhaa.",
+                "excerpt": "Beeksisa barbaachisaa fi odeeffannoo ofiisaa Hospitaala Waliigalaa Haji Abdalla irraa argadhaa.",
                 "imageAlt": "Gamoo hospitaalaa fi naannoo isaa",
                 "body": "Fuulli fakkeenyaa kun akkaataa beeksisoonni ofiisaa hospitaalaa itti dhiyaatan agarsiisa. Beeksisoonni barbaachisoo, haaromsi tajaajilaa fi odeeffannoon ofiisaa biroo erga hospitaalaan mirkanaa'anii booda asitti maxxanfamuu danda'u."
             },
@@ -250,7 +255,7 @@
 
             "hospital-announcement": {
                 "title": "Beeksisa Hospitaalaa",
-                "excerpt": "Beeksisa barbaachisaa fi odeeffannoo ofiisaa Hospitaala Waliigalaa Bedellee irraa argadhaa.",
+                "excerpt": "Beeksisa barbaachisaa fi odeeffannoo ofiisaa Hospitaala Waliigalaa Haji Abdalla irraa argadhaa.",
                 "imageAlt": "Gamoo hospitaalaa fi naannoo isaa",
                 "body": "Fuulli fakkeenyaa kun akkaataa beeksisoonni ofiisaa hospitaalaa itti dhiyaatan agarsiisa. Beeksisoonni barbaachisoo, haaromsi tajaajilaa fi odeeffannoon ofiisaa biroo erga hospitaalaan mirkanaa'anii booda asitti maxxanfamuu danda'u."
             },
@@ -382,11 +387,11 @@
             },
             "languages": {
                 "question": "Marsariitii kana afaanota adda addaatiin ilaaluu nan danda'aa?",
-                "answer": "Eeyyee. Marsariitichi Afaan Ingilizii, Afaan Oromoo fi Afaan Amaaraa ni deeggara."
+                "answer": "Eeyyee. Marsariitichi Afaan Ingilizii, Afaan Oromoo, Afaan Amaaraa, Afaan Somaalee fi Afaan Tigiree ni deeggara."
             }
         }
     },
-    "previewNote": "Hubachiisa: Fuulli kun yeroo ammaa kaayyoo agarsiisa marsariitiif odeeffannoo waliigalaa qofa dhiyeessa. Imaammata ofiisaa hospitaalichaa miti. Adeemsi, ulaagaaleen fi imaammatni dhukkubsattootaa hundi maxxanfamuu isaanii dura Hospitaala Gamtaa Beddelleetiin ilaalamuu fi raggaasifamuu qabu."
+    "previewNote": "Hubachiisa: Fuulli kun yeroo ammaa kaayyoo agarsiisa marsariitiif odeeffannoo waliigalaa qofa dhiyeessa. Imaammata ofiisaa hospitaalichaa miti. Adeemsi, ulaagaaleen fi imaammatni dhukkubsattootaa hundi maxxanfamuu isaanii dura Hospitaala Waliigalaa Haji Abdalla ilaalamuu fi raggaasifamuu qabu."
 },
 
     "contact": {
@@ -399,31 +404,34 @@
         "info": {
             "eyebrow": "ODEEFFANNOO QUNNAMTII",
             "heading": "Akkamitti Nu Qunnamuu Dandeessu?",
-            "description": "Odeeffannoon qunnamtii hospitaalichaa erga mirkanaa'ee booda asitti ni maxxanfama.",
+            "description": "Hospitaala Waliigalaa Haji Abdalla qunnamuuf odeeffannoo armaan gadii fayyadamaa.",
             "pending": "Mirkanaa'uu qaba",
             "address": {
-                "title": "Teessoo Hospitaalaa"
+                "title": "ADDRESS",
+                "value": "KEBELE 15, JIGJIGA, SOMALI REGION, Ethiopia"
+            },
+            "contact": {
+                "title": "CONTACT",
+                "value": "AHMED DAGANE, CEO"
             },
             "phone": {
-                "title": "Lakkoofsa Bilbilaa"
+                "title": "PHONE",
+                "value": "+251 971 713 170"
             },
             "email": {
-                "title": "Teessoo Imeelii"
-            },
-            "hours": {
-                "title": "Sa'aatii Hojii"
+                "title": "EMAIL",
+                "value": "Hajiabdallageneralhospital@gmail.com"
             }
         },
         "location": {
             "eyebrow": "IDDOO KEENYA ARGUU",
-            "title": "Hospitaala Gamtaa Beddellee Daawwadhaa",
-            "description": "Isin simachuuf hawwii qabna. Qajeelfamni daandii fi odeeffannoon iddoon hospitaalichaa erga mirkanaa'ee booda asitti ni dhiyaata.",
+            "title": "Hospitaala Waliigalaa Haji Abdalla Daawwadhaa",
+            "description": "Isin Kebele 15, Jigjiga, Somali Region, Ethiopia keessatti simachuuf hawwii qabna.",
             "addressLabel": "Iddoo Hospitaalichaa",
             "mapTitle": "Kaartaa Iddoo Hospitaalichaa",
-            "mapDescription": "Iddoon sirrii hospitaalichaa erga mirkanaa'ee booda kaartaan socho'aa ni jiraata.",
-            "mapPending": "Iddoon mirkanaa'aa jira",
-            "demoAddress": "Finfinnee, Itoophiyaa (iddoo yeroo agarsiisaaf)",
-            "note": "Kun iddoo agarsiisaaf qofa; teessoo mirkanaa'aa Hospitaala Gamtaa Beddellee miti.",
+            "mapDescription": "Nu argadhaa: Kebele 15, Jigjiga, Somali Region, Ethiopia.",
+            "address": "KEBELE 15, JIGJIGA, SOMALI REGION, Ethiopia",
+            "note": "Address: KEBELE 15, JIGJIGA, SOMALI REGION, Ethiopia.",
             "directions": "Google Maps irratti ilaalaa"
             
         },

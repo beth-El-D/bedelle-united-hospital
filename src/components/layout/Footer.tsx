@@ -7,6 +7,7 @@ import {
     Globe,
     ArrowUp,
     HeartPulse,
+    UserRound,
 } from 'lucide-react';
 
 import { useTranslation } from 'react-i18next';
@@ -31,11 +32,11 @@ const Footer = () => {
                     <Link to="/" className="footer-brand">
                         <img
                             src="/logo.png"
-                            alt="Bedelle United Hospital"
+                            alt=""
                             className="footer-logo"
                         />
 
-                        <span>Bedelle United Hospital</span>
+                        <span>{t('hospital.name')}</span>
                     </Link>
 
                     <p>{t('footer.description')}</p>
@@ -68,18 +69,23 @@ const Footer = () => {
 
                     <div className="footer-contact-list">
                         <div className="footer-contact-item">
+                            <UserRound size={19} />
+                            <span>{t('footer.contactPerson')}</span>
+                        </div>
+
+                        <div className="footer-contact-item">
                             <MapPin size={19} />
                             <span>{t('footer.location')}</span>
                         </div>
 
                         <div className="footer-contact-item">
                             <Phone size={19} />
-                            <span>{t('footer.phonePending')}</span>
+                            <span>{t('footer.phone')}</span>
                         </div>
 
                         <div className="footer-contact-item">
                             <Mail size={19} />
-                            <span>{t('footer.emailPending')}</span>
+                            <span>{t('footer.email')}</span>
                         </div>
                     </div>
 

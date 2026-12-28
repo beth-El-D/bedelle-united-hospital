@@ -6,10 +6,10 @@ const LocationSection = () => {
     const { t } = useTranslation();
 
     const mapUrl =
-        'https://www.google.com/maps?q=Addis+Ababa,+Ethiopia&output=embed';
+        'https://www.google.com/maps?q=KEBELE+15,+JIGJIGA,+SOMALI+REGION,+Ethiopia&output=embed';
 
     const directionsUrl =
-        'https://www.google.com/maps/search/?api=1&query=Addis+Ababa%2C%20Ethiopia';
+        'https://www.google.com/maps/search/?api=1&query=KEBELE%2015%2C%20JIGJIGA%2C%20SOMALI%20REGION%2C%20Ethiopia';
 
     return (
         <section className="contact-location-section">
@@ -31,7 +31,7 @@ const LocationSection = () => {
                         </strong>
 
                         <span>
-                            {t('contact.location.demoAddress')}
+                            {t('contact.location.address')}
                         </span>
                     </div>
                 </div>
@@ -53,7 +53,7 @@ const LocationSection = () => {
 
             <div className="contact-map-container">
                 <iframe
-                    title="Demo map of Addis Ababa, Ethiopia"
+                    title={t('contact.location.mapTitle')}
                     src={mapUrl}
                     loading="lazy"
                     referrerPolicy="no-referrer-when-downgrade"

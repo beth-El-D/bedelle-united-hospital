@@ -21,7 +21,7 @@ const HomeIntroduction = () => {
 
                     <div className="intro-image-label">
                         <CheckCircle2 size={19} />
-                        <span>Bedelle, Oromia, Ethiopia</span>
+                        <span>{t('topbar.location')}</span>
                     </div>
 
                     <div className="intro-image-decoration" />

@@ -15,8 +15,11 @@ import NewsPage from '../features/news/pages/NewsPage';
 import NewsDetailPage from '../features/news/pages/NewsDetailPage';
 
 import PatientInformationPage from '../features/patients/pages/PatientInformationPage';
+import { useTranslation } from 'react-i18next';
 
 const AppRoutes = () => {
+    const { t } = useTranslation();
+
     return (
         <BrowserRouter>
             <Routes>
@@ -28,7 +31,7 @@ const AppRoutes = () => {
                         element={
                             <PagePlaceholder
                                 title="About Us"
-                                description="Learn more about Bedelle United Hospital."
+                                description={`${t('hospital.aboutDescription')} ${t('hospital.name')}.`}
                             />
                         }
                     />

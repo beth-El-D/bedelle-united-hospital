@@ -1,6 +1,10 @@
 {
+    "hospital": {
+        "name": "ሀጂ አብደላ አጠቃላይ ሆስፒታል",
+        "aboutDescription": "ስለዚህ ተቋም ተጨማሪ ይወቁ"
+    },
     "topbar": {
-        "location": "በደሌ፣ ኦሮሚያ፣ ኢትዮጵያ",
+        "location": "KEBELE 15, JIGJIGA, SOMALI REGION, Ethiopia",
         "workingHours": "ማህበረሰባችንን በቁርጠኝነት ማገልገል",
         "emergency": "የአደጋ ጊዜ አገልግሎት"
     },
@@ -21,11 +25,12 @@
         "quickLinks": "ፈጣን አገናኞች",
         "contactUs": "ያግኙን",
         "followUs": "ይከተሉን",
-        "location": "በደሌ፣ ኦሮሚያ፣ ኢትዮጵያ",
-        "copyright": "በደሌ ዩናይትድ ሆስፒታል። መብቱ በሕግ የተጠበቀ ነው።",
+        "location": "KEBELE 15, JIGJIGA, SOMALI REGION, Ethiopia",
+        "copyright": "ሀጂ አብደላ አጠቃላይ ሆስፒታል። መብቱ በሕግ የተጠበቀ ነው።",
         "tagline": "ማህበረሰባችንን ለመንከባከብ ቁርጠኛ ነን",
-        "phonePending": "የስልክ ቁጥር በኋላ ይረጋገጣል",
-        "emailPending": "ይፋዊ ኢሜይል በኋላ ይረጋገጣል",
+        "contactPerson": "CONTACT: AHMED DAGANE, CEO",
+        "phone": "PHONE: +251 971 713 170",
+        "email": "EMAIL: Hajiabdallageneralhospital@gmail.com",
         "getInTouch": "ያግኙን",
         "socialPending": "ይፋዊ የማህበራዊ ሚዲያ መለያዎች በቅርቡ ይጨመራሉ",
         "socialDescription": "የመስመር ላይ አገልግሎታችንን ስናሻሽል ከእኛ ጋር ይቆዩ።",
@@ -35,7 +40,7 @@
     ,
     "home": {
         "hero": {
-            "eyebrow": "ወደ በደሌ ዩናይትድ ሆስፒታል እንኳን በደህና መጡ",
+            "eyebrow": "ወደ ሀጂ አብደላ አጠቃላይ ሆስፒታል እንኳን በደህና መጡ",
             "title": "ጤናዎ ቅድሚያችን ነው",
             "description": "ለማህበረሰባችን በርህራሄ የተሞላ የጤና እንክብካቤና ጥራት ያለው የሕክምና አገልግሎት ለመስጠት ቁርጠኞች ነን። ጤናዎ ቅድሚያችን ነው።",
             "primaryButton": "አገልግሎቶቻችንን ይመልከቱ",
@@ -45,7 +50,7 @@
         "intro": {
             "eyebrow": "ስለ ሆስፒታላችን",
             "title": "በርህራሄና በቁርጠኝነት የሚሰጥ የጤና እንክብካቤ",
-            "description": "ወደ በደሌ ዩናይትድ ሆስፒታል እንኳን በደህና መጡ። ማህበረሰባችን አስፈላጊ የሆስፒታል መረጃዎችን፣ የጤና አገልግሎቶችንና ለታካሚዎች የሚጠቅሙ መረጃዎችን እንዲያገኝ እንረዳለን።",
+            "description": "ወደ ሀጂ አብደላ አጠቃላይ ሆስፒታል እንኳን በደህና መጡ። ማህበረሰባችን አስፈላጊ የሆስፒታል መረጃዎችን፣ የጤና አገልግሎቶችንና ለታካሚዎች የሚጠቅሙ መረጃዎችን እንዲያገኝ እንረዳለን።",
             "descriptionTwo": "ስለሚገኙ አገልግሎቶች፣ ስለ ሆስፒታሉ ክፍሎችና ለጉብኝትዎ ጠቃሚ መረጃዎችን ለማግኘት ድረ ገጻችንን ይጎብኙ።",
             "button": "ተጨማሪ ይወቁ",
             "imageAlt": "በዘመናዊ ሆስፒታል ውስጥ የጤና ባለሙያዎች"
@@ -75,7 +80,7 @@
 "medicalServices": {
     "eyebrow": "የጤና አገልግሎቶቻችን",
     "title": "የሕክምና አገልግሎቶች",
-    "description": "በበደሌ ዩኒቨርሳል ሆስፒታል ሊገኙ ስለሚችሉ የጤና አገልግሎቶች መረጃ ያግኙ።",
+    "description": "በሀጂ አብደላ አጠቃላይ ሆስፒታል ሊገኙ ስለሚችሉ የጤና አገልግሎቶች መረጃ ያግኙ።",
     "learnMore": "ተጨማሪ ይወቁ",
     "viewAll": "ሁሉንም አገልግሎቶች ይመልከቱ",
     "items": {
@@ -157,7 +162,7 @@
         },
         "accessibility": {
             "title": "በብዙ ቋንቋዎች",
-            "description": "የድረ-ገጹን መረጃ በእንግሊዝኛ፣ በኦሮምኛ እና በአማርኛ ያግኙ።"
+            "description": "የድረ-ገጹን መረጃ በእንግሊዝኛ፣ በኦሮምኛ፣ በአማርኛ፣ በሶማሊኛ እና በትግርኛ ያግኙ።"
         }
     }
 },
@@ -365,11 +370,11 @@
             },
             "languages": {
                 "question": "ይህን ድረ-ገጽ በተለያዩ ቋንቋዎች ማየት እችላለሁ?",
-                "answer": "አዎ። ድረ-ገጹ እንግሊዝኛን፣ አፋን ኦሮሞንና አማርኛን ይደግፋል።"
+                "answer": "አዎ። ድረ-ገጹ እንግሊዝኛን፣ አፋን ኦሮሞን፣ አማርኛን፣ ሶማሊኛንና ትግርኛን ይደግፋል።"
             }
         }
     },
-    "previewNote": "አስፈላጊ ማሳሰቢያ፦ ይህ ገጽ በአሁኑ ጊዜ ለድረ-ገጹ ቅድመ እይታ ዓላማ አጠቃላይ የታካሚ መረጃዎችን ብቻ ያቀርባል። ይህ የሆስፒታሉ ይፋዊ ፖሊሲ አይደለም። ሁሉም ሂደቶች፣ መስፈርቶችና የታካሚ ፖሊሲዎች ከመታተማቸው በፊት በበደሌ ዩናይትድ ሆስፒታል መገምገምና መፅደቅ አለባቸው።"
+    "previewNote": "አስፈላጊ ማሳሰቢያ፦ ይህ ገጽ በአሁኑ ጊዜ ለድረ-ገጹ ቅድመ እይታ ዓላማ አጠቃላይ የታካሚ መረጃዎችን ብቻ ያቀርባል። ይህ የሆስፒታሉ ይፋዊ ፖሊሲ አይደለም። ሁሉም ሂደቶች፣ መስፈርቶችና የታካሚ ፖሊሲዎች ከመታተማቸው በፊት በሀጂ አብደላ አጠቃላይ ሆስፒታል መገምገምና መፅደቅ አለባቸው።"
 },
 
 
@@ -383,31 +388,34 @@
         "info": {
             "eyebrow": "የመገናኛ መረጃ",
             "heading": "እንዴት ሊያገኙን ይችላሉ?",
-            "description": "የሆስፒታሉ የመገናኛ መረጃ ከተረጋገጠ በኋላ እዚህ ይታተማል።",
+            "description": "የሀጂ አብደላ አጠቃላይ ሆስፒታል የመገናኛ መረጃዎችን ከታች ይመልከቱ።",
             "pending": "ይረጋገጣል",
             "address": {
-                "title": "የሆስፒታሉ አድራሻ"
+                "title": "ADDRESS",
+                "value": "KEBELE 15, JIGJIGA, SOMALI REGION, Ethiopia"
+            },
+            "contact": {
+                "title": "CONTACT",
+                "value": "AHMED DAGANE, CEO"
             },
             "phone": {
-                "title": "ስልክ ቁጥር"
+                "title": "PHONE",
+                "value": "+251 971 713 170"
             },
             "email": {
-                "title": "የኢሜይል አድራሻ"
-            },
-            "hours": {
-                "title": "የሥራ ሰዓት"
+                "title": "EMAIL",
+                "value": "Hajiabdallageneralhospital@gmail.com"
             }
         },
         "location": {
             "eyebrow": "አድራሻችንን ያግኙ",
-            "title": "በደሌ ዩናይትድ ሆስፒታልን ይጎብኙ",
-            "description": "እርስዎን በደስታ እንቀበላለን። የአቅጣጫና የቦታ መረጃዎች ከተረጋገጡ በኋላ እዚህ ይቀርባሉ።",
+            "title": "ሀጂ አብደላ አጠቃላይ ሆስፒታልን ይጎብኙ",
+            "description": "በKebele 15, Jigjiga, Somali Region, Ethiopia እንደምንቀበልዎ ደስ ይለናል።",
             "addressLabel": "የሆስፒታሉ ቦታ",
             "mapTitle": "የሆስፒታሉ የካርታ ቦታ",
-            "mapDescription": "የሆስፒታሉ ትክክለኛ ቦታ ከተረጋገጠ በኋላ ተንቀሳቃሽ ካርታ ይጨመራል።",
-            "mapPending": "ቦታው በማረጋገጥ ላይ ነው",
-            "demoAddress": "አዲስ አበባ፣ ኢትዮጵያ (ጊዜያዊ የማሳያ ቦታ)",
-            "note": "ይህ ለማሳያ ብቻ የተመረጠ ቦታ ነው፤ የበደሌ ዩናይትድ ሆስፒታል የተረጋገጠ አድራሻ አይደለም።",
+            "mapDescription": "አድራሻችን፦ Kebele 15, Jigjiga, Somali Region, Ethiopia።",
+            "address": "KEBELE 15, JIGJIGA, SOMALI REGION, Ethiopia",
+            "note": "Address: KEBELE 15, JIGJIGA, SOMALI REGION, Ethiopia.",
             "directions": "በGoogle Maps ላይ ይመልከቱ"
             
         },
