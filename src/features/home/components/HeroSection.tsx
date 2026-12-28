@@ -66,7 +66,7 @@ const HeroSection = () => {
 
                     <div className="hero-location">
                         <MapPin size={16} />
-                        <span>{t('topbar.location')}</span>
+                        <span>Bedelle, Oromia, Ethiopia</span>
                     </div>
 
                 </div>

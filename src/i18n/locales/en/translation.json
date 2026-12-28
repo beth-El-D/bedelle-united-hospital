@@ -1,10 +1,6 @@
 {
-    "hospital": {
-        "name": "Haji Abdalla General Hospital",
-        "aboutDescription": "Learn more about"
-    },
     "topbar": {
-        "location": "KEBELE 15, JIGJIGA, SOMALI REGION, Ethiopia",
+        "location": "Bedelle, Oromia, Ethiopia",
         "workingHours": "Serving our community",
         "emergency": "Emergency Services"
     },
@@ -25,12 +21,11 @@
         "quickLinks": "Quick Links",
         "contactUs": "Contact Us",
         "followUs": "Follow Us",
-        "location": "KEBELE 15, JIGJIGA, SOMALI REGION, Ethiopia",
-        "copyright": "Haji Abdalla General Hospital. All rights reserved.",
+        "location": "Bedelle, Oromia, Ethiopia",
+        "copyright": "Bedelle United Hospital. All rights reserved.",
         "tagline": "Committed to caring for our community",
-        "contactPerson": "CONTACT: AHMED DAGANE, CEO",
-        "phone": "PHONE: +251 971 713 170",
-        "email": "EMAIL: Hajiabdallageneralhospital@gmail.com",
+        "phonePending": "Phone number to be confirmed",
+        "emailPending": "Official email to be confirmed",
         "getInTouch": "Get in touch",
         "socialPending": "Official social media accounts coming soon",
         "socialDescription": "Stay connected with us as we continue to improve our online presence.",
@@ -40,7 +35,7 @@
     ,
     "home": {
         "hero": {
-            "eyebrow": "WELCOME TO HAJI ABDALLA GENERAL HOSPITAL",
+            "eyebrow": "WELCOME TO BEDELLE UNITED HOSPITAL",
             "title": "Your Health, Our Priority",
             "description": "We are committed to providing compassionate healthcare and quality medical services to our community. Your wellbeing is at the heart of everything we do.",
             "primaryButton": "Explore Our Services",
@@ -51,7 +46,7 @@
         "intro": {
             "eyebrow": "ABOUT OUR HOSPITAL",
             "title": "Healthcare With Compassion and Commitment",
-            "description": "Welcome to Haji Abdalla General Hospital. We are here to help our community access important hospital information, healthcare services, and patient resources.",
+            "description": "Welcome to Bedelle United Hospital. We are here to help our community access important hospital information, healthcare services, and patient resources.",
             "descriptionTwo": "Explore our website to learn about available services, discover hospital departments, and find useful information for your visit.",
             "button": "Discover More",
             "imageAlt": "Healthcare professionals in a modern hospital"
@@ -81,7 +76,7 @@
 "medicalServices": {
     "eyebrow": "OUR HEALTHCARE",
     "title": "Healthcare Services",
-    "description": "Explore information about healthcare services that may be available at Haji Abdalla General Hospital.",
+    "description": "Explore information about healthcare services that may be available at Bedelle United Hospital.",
     "learnMore": "Learn More",
     "viewAll": "Explore All Services",
     "items": {
@@ -164,7 +159,7 @@
         },
         "accessibility": {
             "title": "Multilingual Access",
-            "description": "Access website information in English, Afaan Oromo, Amharic, Somali, and Tigrinya."
+            "description": "Access website information in English, Afaan Oromo, and Amharic."
         }
     }
 },
@@ -205,12 +200,12 @@
         
         "hospital-announcement": {
             "title": "Hospital Announcements",
-            "excerpt": "Find important announcements and official notices from Haji Abdalla General Hospital.",
+            "excerpt": "Find important announcements and official notices from Bedelle United Hospital.",
             "imageAlt": "Hospital building and surroundings",
 
             "hospital-announcement": {
                 "title": "Hospital Announcements",
-                "excerpt": "Find important announcements and official notices from Haji Abdalla General Hospital.",
+                "excerpt": "Find important announcements and official notices from Bedelle United Hospital.",
                 "imageAlt": "Hospital building and surroundings",
                 "body": "This sample page demonstrates how official hospital announcements will be presented. Important notices, service updates, and other official information can be published here after approval by the hospital."
             },
@@ -234,7 +229,7 @@
 
             "hospital-announcement": {
                 "title": "Hospital Announcements",
-                "excerpt": "Find important announcements and official notices from Haji Abdalla General Hospital.",
+                "excerpt": "Find important announcements and official notices from Bedelle United Hospital.",
                 "imageAlt": "Hospital building and surroundings",
                 "body": "This sample page demonstrates how official hospital announcements will be presented. Important notices, service updates, and other official information can be published here after approval by the hospital."
             },
@@ -257,7 +252,7 @@
             "imageAlt": "Hospital environment",
             "hospital-announcement": {
                 "title": "Hospital Announcements",
-                "excerpt": "Find important announcements and official notices from Haji Abdalla General Hospital.",
+                "excerpt": "Find important announcements and official notices from Bedelle United Hospital.",
                 "imageAlt": "Hospital building and surroundings",
                 "body": "This sample page demonstrates how official hospital announcements will be presented. Important notices, service updates, and other official information can be published here after approval by the hospital."
             },
@@ -391,11 +386,11 @@
             },
             "languages": {
                 "question": "Can I view this website in different languages?",
-                "answer": "Yes. The website provides English, Afaan Oromo, Amharic, Somali, and Tigrinya language options."
+                "answer": "Yes. The website provides English, Afaan Oromo, and Amharic language options."
             }
         }
     },
-    "previewNote": "Important: This page currently provides general patient information for website preview purposes. It is not an official statement of hospital policy. All procedures, requirements, and patient policies must be reviewed and approved by Haji Abdalla General Hospital before publication."
+    "previewNote": "Important: This page currently provides general patient information for website preview purposes. It is not an official statement of hospital policy. All procedures, requirements, and patient policies must be reviewed and approved by Bedelle United Hospital before publication."
 },
 
 
@@ -409,34 +404,31 @@
         "info": {
             "eyebrow": "CONTACT INFORMATION",
             "heading": "How Can You Reach Us?",
-            "description": "Contact Haji Abdalla General Hospital using the details below.",
+            "description": "Our contact details will be published here once confirmed by the hospital.",
             "pending": "To be confirmed",
             "address": {
-                "title": "ADDRESS",
-                "value": "KEBELE 15, JIGJIGA, SOMALI REGION, Ethiopia"
-            },
-            "contact": {
-                "title": "CONTACT",
-                "value": "AHMED DAGANE, CEO"
+                "title": "Hospital Address"
             },
             "phone": {
-                "title": "PHONE",
-                "value": "+251 971 713 170"
+                "title": "Phone Number"
             },
             "email": {
-                "title": "EMAIL",
-                "value": "Hajiabdallageneralhospital@gmail.com"
+                "title": "Email Address"
+            },
+            "hours": {
+                "title": "Working Hours"
             }
         },
         "location": {
             "eyebrow": "FIND OUR LOCATION",
-            "title": "Visit Haji Abdalla General Hospital",
-            "description": "We look forward to welcoming you at Kebele 15, Jigjiga, Somali Region, Ethiopia.",
+            "title": "Visit Bedelle United Hospital",
+            "description": "We look forward to welcoming you. Confirmed directions and location details will be provided here.",
             "addressLabel": "Hospital Location",
             "mapTitle": "Hospital Location Map",
-            "mapDescription": "Find us at Kebele 15, Jigjiga, Somali Region, Ethiopia.",
-            "address": "KEBELE 15, JIGJIGA, SOMALI REGION, Ethiopia",
-            "note": "Address: KEBELE 15, JIGJIGA, SOMALI REGION, Ethiopia.",
+            "mapDescription": "An interactive map will be available after the hospital's exact location is verified.",
+            "mapPending": "Location awaiting confirmation",
+            "demoAddress": "Addis Ababa, Ethiopia (temporary demo location)",
+            "note": "This is a demonstration location, not the verified address of Bedelle United Hospital.",
             "directions": "Explore on Google Maps"
         },
         "emergency": {

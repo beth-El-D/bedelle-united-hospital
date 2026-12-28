@@ -22,7 +22,7 @@ const Navbar = () => {
                     className="mobile-brand"
                     onClick={closeMenu}
                 >
-                    {t('hospital.name')}
+                    Bedelle United Hospital
                 </Link>
 
                 <button

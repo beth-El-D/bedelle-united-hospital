@@ -13,16 +13,12 @@ const languageMap: Record<string, string> = {
     en: 'en',
     om: 'om',
     am: 'am',
-    so: 'so',
-    ti: 'ti',
 };
 
 const localeMap: Record<string, string> = {
     en: 'en_US',
     om: 'om_ET',
     am: 'am_ET',
-    so: 'so_SO',
-    ti: 'ti_ET',
 };
 
 const SEO = ({
@@ -31,7 +27,7 @@ const SEO = ({
     image = '/logo.png',
     type = 'website',
 }: SEOProps) => {
-    const { i18n, t } = useTranslation();
+    const { i18n } = useTranslation();
 
     useEffect(() => {
         const language = i18n.resolvedLanguage || i18n.language;
@@ -52,9 +48,7 @@ const SEO = ({
 
         const canonicalUrl = `${window.location.origin}${pathname}`;
 
-        const hospitalName = t('hospital.name');
-
-        document.title = `${title} | ${hospitalName}`;
+        document.title = `${title} | Bedelle United Hospital`;
         document.documentElement.lang = htmlLanguage;
 
         const updateMeta = (
@@ -98,7 +92,7 @@ const SEO = ({
         updateMeta('property', 'og:type', type);
         updateMeta('property', 'og:url', canonicalUrl);
         updateMeta('property', 'og:image', absoluteImage);
-        updateMeta('property', 'og:site_name', hospitalName);
+        updateMeta('property', 'og:site_name', 'Bedelle United Hospital');
         updateMeta('property', 'og:locale', locale);
 
         // Twitter / X metadata
@@ -112,7 +106,6 @@ const SEO = ({
         description,
         image,
         type,
-        t,
         i18n.language,
         i18n.resolvedLanguage
     ]);

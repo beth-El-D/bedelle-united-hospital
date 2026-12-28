@@ -13,10 +13,9 @@ const Header = () => {
                 <Link to="/" className="hospital-brand">
                     <img
                         src="/logo.png"
-                        alt=""
-                        className="hospital-logo-mark"
+                        alt="Bedelle United Hospital"
+                        className="hospital-logo"
                     />
-                    <span className="hospital-brand-name">{t('hospital.name')}</span>
                 </Link>
 
                 <div className="header-right">

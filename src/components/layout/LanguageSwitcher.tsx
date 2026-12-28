@@ -5,8 +5,6 @@ const languages = [
     { code: 'en', label: 'EN', name: 'English' },
     { code: 'om', label: 'OM', name: 'Afaan Oromo' },
     { code: 'am', label: 'አማ', name: 'አማርኛ' },
-    { code: 'so', label: 'SO', name: 'Soomaali' },
-    { code: 'ti', label: 'ትግ', name: 'ትግርኛ' },
 ];
 
 const LanguageSwitcher = () => {

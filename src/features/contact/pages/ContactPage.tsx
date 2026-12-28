@@ -58,7 +58,10 @@ const ContactPage = () => {
                             key={item.id}
                             icon={item.icon}
                             title={t(item.titleKey)}
-                            value={t(item.valueKey)}
+                            value={
+                                item.value ||
+                                t(item.fallbackKey)
+                            }
                         />
                     ))}
                 </div>
